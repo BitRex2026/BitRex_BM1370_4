@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "My_Library") (type "KiCad") (uri "E:/NERD/002-Proj/001-BitRex/007-1370-4/My_Library.pretty") (options "") (descr ""))
+)

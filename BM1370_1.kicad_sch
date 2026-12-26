@@ -994,7 +994,7 @@
 				)
 			)
 			(symbol "BM1370_mode1_1_1"
-				(pin power_in line
+				(pin passive line
 					(at -17.78 17.78 0)
 					(length 2.54)
 					(name "VDD3_0"
@@ -1012,7 +1012,7 @@
 						)
 					)
 				)
-				(pin power_in line
+				(pin passive line
 					(at -17.78 15.24 0)
 					(length 2.54)
 					(name "VDD2_0"
@@ -1030,7 +1030,7 @@
 						)
 					)
 				)
-				(pin power_in line
+				(pin passive line
 					(at -17.78 12.7 0)
 					(length 2.54)
 					(name "VDD1_0"
@@ -1174,7 +1174,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -17.78 -7.62 0)
 					(length 2.54)
 					(name "LITE_PAD"
@@ -1480,7 +1480,7 @@
 						)
 					)
 				)
-				(pin power_in line
+				(pin passive line
 					(at 17.78 12.7 180)
 					(length 2.54)
 					(name "VDD1_1"
@@ -1498,7 +1498,7 @@
 						)
 					)
 				)
-				(pin power_in line
+				(pin passive line
 					(at 17.78 15.24 180)
 					(length 2.54)
 					(name "VDD2_1"
@@ -1516,7 +1516,7 @@
 						)
 					)
 				)
-				(pin power_in line
+				(pin passive line
 					(at 17.78 17.78 180)
 					(length 2.54)
 					(name "VDD3_1"
@@ -1934,33 +1934,60 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Oscillator:ASDMB-xxxMHz"
+		(symbol "New_Library:XO32"
+			(pin_names
+				(offset 0.254)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "Y"
-				(at -6.35 6.35 0)
+				(at -5.08 6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
-			(property "Value" "ASDMB-xxxMHz"
-				(at 11.43 6.35 0)
+			(property "Value" "XO32"
+				(at 1.27 -6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
-			(property "Footprint" "Oscillator:Oscillator_SMD_Abracon_ASDMB-4Pin_2.5x2.0mm"
+			(property "Footprint" "Oscillator:Oscillator_SMD_EuroQuartz_XO32-4Pin_3.2x2.5mm"
+				(at 17.78 -8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "http://cdn-reichelt.de/documents/datenblatt/B400/XO32.pdf"
+				(at -2.54 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "HCMOS Clock Oscillator"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1971,18 +1998,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://abracon.com/Oscillators/ASDMB.pdf"
-				(at 7.62 11.43 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "1.8-3.3V SMD Ultra Miniature Crystal Clock Oscillator, Abracon"
+			(property "ki_keywords" "Crystal Clock Oscillator"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1993,7 +2009,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "1.8-3.3V SMD Ultra Miniature Crystal Clock Oscillator"
+			(property "ki_fp_filters" "Oscillator*SMD*EuroQuartz*XO32*3.2x2.5mm*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2004,21 +2020,10 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "Oscillator*SMD*Abracon*ASDMB*2.5x2.0mm*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "ASDMB-xxxMHz_1_1"
+			(symbol "XO32_0_1"
 				(rectangle
-					(start -7.62 5.08)
-					(end 7.62 -5.08)
+					(start -5.08 5.08)
+					(end 5.08 -5.08)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -2029,8 +2034,8 @@
 				)
 				(polyline
 					(pts
-						(xy -4.445 2.54) (xy -3.81 2.54) (xy -3.81 3.81) (xy -3.175 3.81) (xy -3.175 2.54) (xy -2.54 2.54)
-						(xy -2.54 3.81) (xy -1.905 3.81) (xy -1.905 2.54)
+						(xy -1.27 -0.762) (xy -1.016 -0.762) (xy -1.016 0.762) (xy -0.508 0.762) (xy -0.508 -0.762) (xy 0 -0.762)
+						(xy 0 0.762) (xy 0.508 0.762) (xy 0.508 -0.762) (xy 0.762 -0.762)
 					)
 					(stroke
 						(width 0)
@@ -2040,10 +2045,12 @@
 						(type none)
 					)
 				)
+			)
+			(symbol "XO32_1_1"
 				(pin input line
-					(at -10.16 0 0)
+					(at -7.62 0 0)
 					(length 2.54)
-					(name "Standby"
+					(name "EN"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2059,7 +2066,7 @@
 					)
 				)
 				(pin power_in line
-					(at 2.54 -7.62 90)
+					(at 0 -7.62 90)
 					(length 2.54)
 					(name "GND"
 						(effects
@@ -2077,9 +2084,9 @@
 					)
 				)
 				(pin output line
-					(at 10.16 0 180)
+					(at 7.62 0 180)
 					(length 2.54)
-					(name "Out"
+					(name "OUT"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2095,9 +2102,9 @@
 					)
 				)
 				(pin power_in line
-					(at 2.54 7.62 270)
+					(at 0 7.62 270)
 					(length 2.54)
-					(name "VDD"
+					(name "V+"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2769,12 +2776,6 @@
 		(uuid "2e72fa72-ec95-444d-80ac-f434dc2a964e")
 	)
 	(junction
-		(at 49.53 130.81)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "334a805a-45db-4a5b-900d-705ce799d408")
-	)
-	(junction
 		(at 242.57 160.02)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2817,12 +2818,6 @@
 		(uuid "409f8513-dac0-419a-bf9d-bd80e83b27e4")
 	)
 	(junction
-		(at 49.53 133.35)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "439ef2de-3c35-49f3-a756-42c3c5f3e33b")
-	)
-	(junction
 		(at 411.48 160.02)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2845,6 +2840,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "51b1814a-f17f-4cb5-a734-c78fbe1caf92")
+	)
+	(junction
+		(at 144.78 160.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "54c5b2ee-0ebd-4757-9ae7-b5dcb74a01a1")
 	)
 	(junction
 		(at 171.45 143.51)
@@ -3049,12 +3050,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "acdc2b07-f36c-4ef7-8dd6-31b569cd5a9a")
-	)
-	(junction
-		(at 144.78 160.02)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b7f8b737-bcd6-47d6-b618-11cf238f7d3b")
 	)
 	(junction
 		(at 363.22 160.02)
@@ -3846,16 +3841,6 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 130.81) (xy 49.53 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "26c96ab6-34eb-42bc-9db9-f85f998d21fb")
-	)
-	(wire
-		(pts
 			(xy 509.27 184.15) (xy 529.59 184.15)
 		)
 		(stroke
@@ -3996,7 +3981,7 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 160.02) (xy 151.13 160.02)
+			(xy 142.24 160.02) (xy 144.78 160.02)
 		)
 		(stroke
 			(width 0)
@@ -4023,16 +4008,6 @@
 			(type default)
 		)
 		(uuid "32d91288-1026-40d1-940f-0ab4c6abce5b")
-	)
-	(wire
-		(pts
-			(xy 49.53 133.35) (xy 49.53 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "331bd717-5152-4606-a0e8-de120e904bb2")
 	)
 	(wire
 		(pts
@@ -4656,16 +4631,6 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 160.02) (xy 144.78 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5c514e94-c2c5-462e-a204-c9ac53c7587b")
-	)
-	(wire
-		(pts
 			(xy 434.34 176.53) (xy 453.39 176.53)
 		)
 		(stroke
@@ -4823,6 +4788,16 @@
 			(type default)
 		)
 		(uuid "630db858-eb55-44f9-88d5-54fca41420c2")
+	)
+	(wire
+		(pts
+			(xy 144.78 160.02) (xy 151.13 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "636d0dbc-a2f2-414e-a538-b4a34fd884af")
 	)
 	(wire
 		(pts
@@ -5123,6 +5098,16 @@
 			(type default)
 		)
 		(uuid "7904e384-2251-4d24-9e7d-bdff5a684c09")
+	)
+	(wire
+		(pts
+			(xy 49.53 143.51) (xy 49.53 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b1c4c4d-4d64-4bfd-9157-706f4d121e14")
 	)
 	(wire
 		(pts
@@ -5836,16 +5821,6 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 127) (xy 49.53 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a4f67310-943b-432e-9f52-4c7080c23b03")
-	)
-	(wire
-		(pts
 			(xy 400.05 173.99) (xy 421.64 173.99)
 		)
 		(stroke
@@ -6476,7 +6451,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 186.69) (xy 57.15 186.69)
+			(xy 50.8 186.69) (xy 62.23 186.69)
 		)
 		(stroke
 			(width 0)
@@ -6796,16 +6771,6 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 160.02) (xy 144.78 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eb48e0c5-0495-47c8-b601-f29a3208fa62")
-	)
-	(wire
-		(pts
 			(xy 400.05 179.07) (xy 473.71 179.07)
 		)
 		(stroke
@@ -7073,6 +7038,16 @@
 			(type default)
 		)
 		(uuid "fde23c4d-3f2a-4b4b-ae30-ea701b5fdf23")
+	)
+	(wire
+		(pts
+			(xy 144.78 160.02) (xy 144.78 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fea924ee-34c4-45ef-bbca-2fcc789e7ffa")
 	)
 	(wire
 		(pts
@@ -7683,7 +7658,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "07389065-b6cb-4c30-b503-2f3fb5bf16d3")
-		(property "Reference" "#PWR0113"
+		(property "Reference" "#PWR0112"
 			(at 41.91 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -7743,7 +7718,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0113")
+					(reference "#PWR0112")
 					(unit 1)
 				)
 			)
@@ -7864,7 +7839,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0cd55607-3070-477c-b578-f09f18bdfed6")
-		(property "Reference" "#PWR0106"
+		(property "Reference" "#PWR0105"
 			(at 39.37 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -7925,7 +7900,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0106")
+					(reference "#PWR0105")
 					(unit 1)
 				)
 			)
@@ -7943,7 +7918,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0f392223-0dc6-4e8e-ba37-fa12d959b15b")
-		(property "Reference" "#PWR0124"
+		(property "Reference" "#PWR0123"
 			(at 69.85 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -8004,7 +7979,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0124")
+					(reference "#PWR0123")
 					(unit 1)
 				)
 			)
@@ -8021,7 +7996,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0f7a9d19-197d-4922-b7a5-f9ea9bff5b21")
-		(property "Reference" "#PWR0111"
+		(property "Reference" "#PWR0110"
 			(at 41.91 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -8082,7 +8057,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0111")
+					(reference "#PWR0110")
 					(unit 1)
 				)
 			)
@@ -8099,7 +8074,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0feac770-1a84-4f36-b998-9e1e881b80ed")
-		(property "Reference" "#PWR0118"
+		(property "Reference" "#PWR0116"
 			(at 53.34 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -8159,7 +8134,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0118")
+					(reference "#PWR0116")
 					(unit 1)
 				)
 			)
@@ -8240,6 +8215,178 @@
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
 					(reference "R29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "New_Library:BM1370_mode1")
+		(at 163.83 186.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "10ecb15e-bddc-433e-baa5-63e758363f13")
+		(property "Reference" "U9"
+			(at 165.9733 161.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BM1370_mode1"
+			(at 165.9733 163.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 180.34 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 156.21 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 163.83 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "328751bc-63e6-4226-b045-1ad36488b3fb")
+		)
+		(pin "24"
+			(uuid "78d7f817-778f-4a5c-b4b1-fba9b92cc34f")
+		)
+		(pin "5"
+			(uuid "80fee1b6-a39a-4874-be64-e9b2dd25ae11")
+		)
+		(pin "27"
+			(uuid "a8cd3360-2966-48a2-bc34-4ddf6e429f87")
+		)
+		(pin "1"
+			(uuid "f65778ae-e130-4617-b278-82ad4d6566e8")
+		)
+		(pin "10"
+			(uuid "25b35771-3379-49ca-b794-b58ba3f5da5c")
+		)
+		(pin "11"
+			(uuid "191aa9be-1bbc-4fc3-b022-47d192996342")
+		)
+		(pin "12"
+			(uuid "28daaa7c-2059-417d-89a2-7a66f6b86b38")
+		)
+		(pin "9"
+			(uuid "46407a62-d751-49c7-9c56-56ea35e8e4dd")
+		)
+		(pin "3"
+			(uuid "236a2c0f-7c89-4591-b94d-f5f389dedda6")
+		)
+		(pin "7"
+			(uuid "096f42ec-356a-457c-bf7a-6045bedbf160")
+		)
+		(pin "8"
+			(uuid "71eb9b2d-620d-4ce0-87c0-3211b1660ae1")
+		)
+		(pin "18"
+			(uuid "99942811-b4ae-4940-beec-b41488338e89")
+		)
+		(pin "19"
+			(uuid "60e913c5-6663-4f64-953d-28da9d5649b0")
+		)
+		(pin "15"
+			(uuid "3c3935fe-df4e-46a2-bfcc-a4b1e23948a8")
+		)
+		(pin "16"
+			(uuid "62bae361-7d2d-43e3-8791-62f9c0b0a27a")
+		)
+		(pin "20"
+			(uuid "0770a81e-7fc0-466f-9425-16d6153701ce")
+		)
+		(pin "2"
+			(uuid "986736ab-a5a4-47b6-be0f-8516bc77f058")
+		)
+		(pin "17"
+			(uuid "95bfa771-a612-4b5b-92e5-398a71c28f56")
+		)
+		(pin "14"
+			(uuid "c5847e42-55f2-43ea-8d6c-3077ed68aef6")
+		)
+		(pin "6"
+			(uuid "1a06f045-d9cd-4526-ad4b-66d0338ad86b")
+		)
+		(pin "21"
+			(uuid "2962ab8d-7d42-4bb2-905d-214bb541927a")
+		)
+		(pin "22"
+			(uuid "2e3c47b3-d363-4b8e-a575-00e57c93a986")
+		)
+		(pin "13"
+			(uuid "43ce383c-0132-4269-8051-5ba975169baa")
+		)
+		(pin "23"
+			(uuid "05ba15d4-ec79-4f6c-9682-4b4633061be0")
+		)
+		(pin "25"
+			(uuid "c4fe28ab-a78c-43a0-8aa5-b607fe6c6ed7")
+		)
+		(pin "26"
+			(uuid "68f12163-7e67-48a3-82df-a89de678aa39")
+		)
+		(pin "29"
+			(uuid "d4c8ddaf-27ae-42f0-a388-02553319ac14")
+		)
+		(pin "30"
+			(uuid "731e8fc3-b140-43ff-9f93-30861ec14e64")
+		)
+		(pin "31"
+			(uuid "7338c200-1c8e-4dc8-874b-1dde20d8d709")
+		)
+		(pin "32"
+			(uuid "a478ba49-e5ac-4af8-bc9b-09b1ea4ebf40")
+		)
+		(pin "28"
+			(uuid "462a001a-0a3e-45b7-9769-3562584ed85e")
+		)
+		(instances
+			(project "BitRex_BM1370_4"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
+					(reference "U9")
 					(unit 1)
 				)
 			)
@@ -8896,7 +9043,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "24b8dc30-5d2e-4b0a-b988-a563cd5bc4d3")
-		(property "Reference" "#PWR0144"
+		(property "Reference" "#PWR0143"
 			(at 163.83 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -8956,179 +9103,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0144")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "New_Library:BM1370_mode1")
-		(at 382.27 186.69 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2666eb39-1fb6-4daf-b595-752fef4d4c9e")
-		(property "Reference" "U12"
-			(at 384.4133 161.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "BM1370_mode1"
-			(at 384.4133 163.83 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "My_Library:BM1370"
-			(at 398.78 219.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 374.65 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 382.27 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "6"
-			(uuid "cd563270-3633-4501-96f8-12e361123fdf")
-		)
-		(pin "4"
-			(uuid "1d6ae82c-80db-4b97-8932-73a7bde48a28")
-		)
-		(pin "15"
-			(uuid "2bd47fff-0827-4afa-97c4-9a338b52d124")
-		)
-		(pin "22"
-			(uuid "ce682f4f-b751-45bb-b23c-46f333ab4f57")
-		)
-		(pin "27"
-			(uuid "a70ae1cb-5e17-494f-a399-5d5b96ff6d03")
-		)
-		(pin "2"
-			(uuid "c916a0c2-0cf3-4199-bc1f-29d4511f268b")
-		)
-		(pin "23"
-			(uuid "76596fe7-6e8e-4105-9b80-5491fd4c83e9")
-		)
-		(pin "5"
-			(uuid "8079f0eb-675f-4872-8b96-378facd185f3")
-		)
-		(pin "24"
-			(uuid "535ac899-3ce6-4465-b408-1e1c8a7b0557")
-		)
-		(pin "16"
-			(uuid "d20b3d1a-3c60-4513-b142-3fbacb6696f4")
-		)
-		(pin "26"
-			(uuid "dddf80b4-19d0-485d-b8a5-6474ce1ffed5")
-		)
-		(pin "8"
-			(uuid "f947b1e2-9df8-47ca-87af-44c489b4e52c")
-		)
-		(pin "10"
-			(uuid "01335892-1708-4bed-98b0-d2a22bbf04ec")
-		)
-		(pin "12"
-			(uuid "c0c46313-caa8-44c9-a335-7c84bfb49dea")
-		)
-		(pin "7"
-			(uuid "ff95ad7e-8a11-446d-8dd7-96f1639af31d")
-		)
-		(pin "13"
-			(uuid "4827f2bf-ed34-428a-a23f-bf48c8260c45")
-		)
-		(pin "1"
-			(uuid "089bb16a-db84-4c7c-9c4e-c45b09802589")
-		)
-		(pin "3"
-			(uuid "66fd302b-cfaa-4bfc-8257-f4346b23d8fb")
-		)
-		(pin "14"
-			(uuid "0f45d1af-88ad-4f9c-88df-efbc75871f79")
-		)
-		(pin "17"
-			(uuid "9a603e22-56f7-497d-9cf6-89d42b4f06db")
-		)
-		(pin "18"
-			(uuid "ae26077e-3bb7-428d-80f6-a42bb0d0c24a")
-		)
-		(pin "19"
-			(uuid "922c2f9f-b89a-4632-a26b-97dee0e98fd1")
-		)
-		(pin "9"
-			(uuid "9019b244-2034-4b9f-a62e-4904687b1ddb")
-		)
-		(pin "20"
-			(uuid "f21ff36d-e61b-4ec7-b2c8-2e8c6e4cd90d")
-		)
-		(pin "11"
-			(uuid "8202de08-7b5e-42ff-a0f8-bed55330d3b9")
-		)
-		(pin "21"
-			(uuid "9539b9a5-923a-49ec-bb66-04df4766c99f")
-		)
-		(pin "25"
-			(uuid "358b3527-74bc-4502-9891-0a41a3119641")
-		)
-		(pin "28"
-			(uuid "101f22ed-db13-42b4-90c9-aa2816318f50")
-		)
-		(pin "29"
-			(uuid "6c61c722-e2c1-46bc-b27b-2e0ca4da728f")
-		)
-		(pin "30"
-			(uuid "601335bc-0a17-49b2-93b8-f5b67145a690")
-		)
-		(pin "31"
-			(uuid "c1d8b4b3-1ffd-4cc1-86a3-de330a3ae478")
-		)
-		(pin "32"
-			(uuid "df33c801-b706-417e-ab8b-1cce34ddfa52")
-		)
-		(instances
-			(project "BitRex_BM1370_4"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "U12")
+					(reference "#PWR0143")
 					(unit 1)
 				)
 			)
@@ -9295,7 +9270,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2c60bcb3-189a-4417-8e78-666f9148342b")
-		(property "Reference" "#PWR0107"
+		(property "Reference" "#PWR0106"
 			(at 39.37 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -9356,7 +9331,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0107")
+					(reference "#PWR0106")
 					(unit 1)
 				)
 			)
@@ -9375,7 +9350,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2e101138-ac3c-42c5-a96e-183541a7c29b")
-		(property "Reference" "#PWR0121"
+		(property "Reference" "#PWR0119"
 			(at 273.05 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -9435,7 +9410,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0121")
+					(reference "#PWR0119")
 					(unit 1)
 				)
 			)
@@ -9919,7 +9894,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3a2d95f8-9669-4338-a95d-ebbd302592d4")
-		(property "Reference" "#PWR0139"
+		(property "Reference" "#PWR0138"
 			(at 420.37 207.01 0)
 			(hide yes)
 			(show_name no)
@@ -9979,7 +9954,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0139")
+					(reference "#PWR0138")
 					(unit 1)
 				)
 			)
@@ -10258,7 +10233,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "41c7b10e-c792-4573-9d00-1c3982bbed8d")
-		(property "Reference" "#PWR0151"
+		(property "Reference" "#PWR0150"
 			(at 300.99 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -10318,7 +10293,179 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0151")
+					(reference "#PWR0150")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "New_Library:BM1370_mode1")
+		(at 382.27 186.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "431d4495-fdc1-434a-9bd5-016a8d260618")
+		(property "Reference" "U11"
+			(at 384.4133 161.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BM1370_mode1"
+			(at 384.4133 163.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 398.78 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 374.65 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 382.27 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "5935365f-6f42-4a0e-90e0-39a64613cc44")
+		)
+		(pin "7"
+			(uuid "00cdde6e-6bcb-4335-8e16-df5555ae7d6f")
+		)
+		(pin "1"
+			(uuid "b953f084-dc87-4bba-ab8e-fc454474deec")
+		)
+		(pin "2"
+			(uuid "7f5ae02c-4e00-4e48-b3a4-c95e5f6cebc3")
+		)
+		(pin "4"
+			(uuid "d0dfb458-9c47-4905-b754-faf4b42f7be2")
+		)
+		(pin "5"
+			(uuid "90f5ab47-8635-43d7-8acf-a9f9de19ff43")
+		)
+		(pin "6"
+			(uuid "17e3b27e-2ae3-4595-a8af-bb6c16952be2")
+		)
+		(pin "20"
+			(uuid "b69c836f-0c9f-483b-b3c7-b82c11642f9c")
+		)
+		(pin "26"
+			(uuid "5b07b957-fa57-4d7f-b559-6e3e730b976e")
+		)
+		(pin "28"
+			(uuid "4e2463e3-3cf6-484e-a6c5-c26e7d4323ff")
+		)
+		(pin "17"
+			(uuid "ef2f655d-3d0c-42d0-80c3-a8c98a4bfd19")
+		)
+		(pin "8"
+			(uuid "a121a4d8-6fde-45d0-9ade-fdab44082b18")
+		)
+		(pin "14"
+			(uuid "eba13b55-818d-4813-841a-0108af6c8e96")
+		)
+		(pin "29"
+			(uuid "6ff55cd1-566b-4068-9e50-4a75a9bae98b")
+		)
+		(pin "22"
+			(uuid "a3746a98-b2cf-4498-9c47-d869c34bf950")
+		)
+		(pin "30"
+			(uuid "277aa258-ea50-4abd-8ebb-0a5bc488d599")
+		)
+		(pin "16"
+			(uuid "372036d9-febb-4918-a848-38fda10a7442")
+		)
+		(pin "18"
+			(uuid "4adb9ab2-a979-4ae2-a505-fa59dc388231")
+		)
+		(pin "11"
+			(uuid "2305a57b-e120-4cae-ba25-831674d56dec")
+		)
+		(pin "25"
+			(uuid "023f7c41-69b3-4159-bbf0-3e1d4b44f22b")
+		)
+		(pin "12"
+			(uuid "b492e2a9-ba0c-40bb-a165-d5d1d55c38d2")
+		)
+		(pin "15"
+			(uuid "f5b62e12-230d-4819-b9a5-abf976763399")
+		)
+		(pin "23"
+			(uuid "81b21cec-38b7-472a-bb60-083bd0be9b26")
+		)
+		(pin "9"
+			(uuid "697b71b1-2ebd-4409-add1-9c2e76c40324")
+		)
+		(pin "13"
+			(uuid "4d593d66-ff64-41ce-926c-3643698b9af6")
+		)
+		(pin "19"
+			(uuid "7d0621f6-b5c9-4eb7-b4fe-9ef0b0fc5e84")
+		)
+		(pin "24"
+			(uuid "c861aaf2-06d9-4fa1-835a-5f250e14aab3")
+		)
+		(pin "10"
+			(uuid "4bca5142-4a8c-48f1-91b4-a2fea02df2c7")
+		)
+		(pin "21"
+			(uuid "cc41e7c2-0ae0-4b10-8d24-567cfd5097ce")
+		)
+		(pin "27"
+			(uuid "8e72020f-6f8e-48b6-9a09-c12166075787")
+		)
+		(pin "31"
+			(uuid "9132e714-6b95-4dfd-a0d6-4980d1a4580a")
+		)
+		(pin "32"
+			(uuid "bfea7004-f7ef-47f6-97c8-72c53149ac9a")
+		)
+		(instances
+			(project "BitRex_BM1370_4"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
+					(reference "U11")
 					(unit 1)
 				)
 			)
@@ -10440,7 +10587,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "45a82747-ad97-4927-a95d-ec7deb6e9567")
-		(property "Reference" "#PWR0123"
+		(property "Reference" "#PWR0122"
 			(at 491.49 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -10500,7 +10647,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0123")
+					(reference "#PWR0122")
 					(unit 1)
 				)
 			)
@@ -10611,7 +10758,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "47461112-5696-4ea4-83eb-667435230879")
-		(property "Reference" "#PWR0122"
+		(property "Reference" "#PWR0121"
 			(at 382.27 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -10671,7 +10818,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0122")
+					(reference "#PWR0121")
 					(unit 1)
 				)
 			)
@@ -10688,7 +10835,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "476c3229-ab81-4ddb-8266-5f473406702a")
-		(property "Reference" "#PWR0143"
+		(property "Reference" "#PWR0142"
 			(at 529.59 207.01 0)
 			(hide yes)
 			(show_name no)
@@ -10748,7 +10895,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0143")
+					(reference "#PWR0142")
 					(unit 1)
 				)
 			)
@@ -10765,7 +10912,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4907ebc9-0dfe-4dc2-a81d-4598e3899215")
-		(property "Reference" "#PWR0131"
+		(property "Reference" "#PWR0130"
 			(at 201.93 207.01 0)
 			(hide yes)
 			(show_name no)
@@ -10825,7 +10972,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0131")
+					(reference "#PWR0130")
 					(unit 1)
 				)
 			)
@@ -10946,7 +11093,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4a9595c6-e3a7-46cd-b326-1b641645aa63")
-		(property "Reference" "#PWR0142"
+		(property "Reference" "#PWR0141"
 			(at 525.78 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -11006,7 +11153,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0142")
+					(reference "#PWR0141")
 					(unit 1)
 				)
 			)
@@ -11285,7 +11432,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5abff98c-f47e-47d6-be5b-9d708261d52a")
-		(property "Reference" "#PWR0112"
+		(property "Reference" "#PWR0111"
 			(at 48.26 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -11345,7 +11492,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0112")
+					(reference "#PWR0111")
 					(unit 1)
 				)
 			)
@@ -11613,178 +11760,6 @@
 		)
 	)
 	(symbol
-		(lib_id "New_Library:BM1370_mode1")
-		(at 273.05 186.69 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5d7a7e4c-df36-4bfa-922d-40ce2bc4d1c2")
-		(property "Reference" "U11"
-			(at 275.1933 161.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "BM1370_mode1"
-			(at 275.1933 163.83 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "My_Library:BM1370"
-			(at 289.56 219.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 265.43 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 273.05 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "6"
-			(uuid "df451212-aba2-45d8-b811-36efd39e6901")
-		)
-		(pin "4"
-			(uuid "8b473559-7df6-4559-b702-12d1b89b102b")
-		)
-		(pin "15"
-			(uuid "3460877e-8b47-4e4a-8724-151f3700d88b")
-		)
-		(pin "22"
-			(uuid "aa082deb-cbc0-4edc-8966-406c133c72ef")
-		)
-		(pin "27"
-			(uuid "a5c24cf3-2bd5-4e56-be88-c2ad486b97e9")
-		)
-		(pin "2"
-			(uuid "67968eb2-9099-4ef9-8f3f-9b043a959139")
-		)
-		(pin "23"
-			(uuid "c4a09055-8ba6-4c7d-ba3f-2b7fcd85adcb")
-		)
-		(pin "5"
-			(uuid "4ffbf6c1-d08f-48e8-89e3-92f025c852a2")
-		)
-		(pin "24"
-			(uuid "d5ac5130-21ef-4eb5-9cce-44e949a0c153")
-		)
-		(pin "16"
-			(uuid "4181d92f-64c9-4773-94d5-c3bd144ba739")
-		)
-		(pin "26"
-			(uuid "ac669936-52e0-41ba-b72b-8510f111b0c4")
-		)
-		(pin "8"
-			(uuid "80070a1e-36d7-4dca-8d07-0dec881fd236")
-		)
-		(pin "10"
-			(uuid "0cc51a1f-704a-43c0-bf24-878cac6e891c")
-		)
-		(pin "12"
-			(uuid "8797e7bf-ca36-45f8-922a-25946f0a34b5")
-		)
-		(pin "7"
-			(uuid "c3b8ea91-ca09-411e-9271-f1fddacd321b")
-		)
-		(pin "13"
-			(uuid "765f2cdc-0d97-4c2f-87ea-3d4337243c7c")
-		)
-		(pin "1"
-			(uuid "420f9434-62ab-42b5-aad5-787caae0c156")
-		)
-		(pin "3"
-			(uuid "f45a42a1-4e7b-4e5e-8aa1-726c36109152")
-		)
-		(pin "14"
-			(uuid "5b2d0e3b-0f7a-443e-8434-f6cc447eabc9")
-		)
-		(pin "17"
-			(uuid "a4854ea6-7123-4457-beaa-102a37523abc")
-		)
-		(pin "18"
-			(uuid "a533398b-0891-4a62-bcbb-82a30d5f51ce")
-		)
-		(pin "19"
-			(uuid "aaaea43d-e0d9-413e-bd21-39f45e882faa")
-		)
-		(pin "9"
-			(uuid "1449cc58-f7ac-4134-a52b-7d7664f8d822")
-		)
-		(pin "20"
-			(uuid "a014f316-4c99-473a-9534-69f142081ae5")
-		)
-		(pin "11"
-			(uuid "de4ae877-46ed-4430-a3c8-a82533805843")
-		)
-		(pin "21"
-			(uuid "8fb4cd58-a6fd-46f8-a9f4-b0485ab97daa")
-		)
-		(pin "25"
-			(uuid "e0ac651a-f05b-43ff-9932-d2fb9e92205a")
-		)
-		(pin "28"
-			(uuid "1a1ca74c-69a9-4346-8239-3a1d5e7ba80a")
-		)
-		(pin "29"
-			(uuid "72b9b14e-906e-4f9b-a611-12ec2c93a378")
-		)
-		(pin "30"
-			(uuid "ddd68c40-1d58-4e14-829b-d3e637fb355a")
-		)
-		(pin "31"
-			(uuid "d82cc268-a264-4c11-883f-1c6531c860fa")
-		)
-		(pin "32"
-			(uuid "c2ba2b42-6549-4b1d-b254-3d6e2a60ae5d")
-		)
-		(instances
-			(project "BitRex_BM1370_4"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "U11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 48.26 110.49 0)
 		(unit 1)
@@ -11898,7 +11873,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "61138a2b-21eb-4412-b448-41bd1817f4b9")
-		(property "Reference" "#PWR0135"
+		(property "Reference" "#PWR0134"
 			(at 311.15 207.01 0)
 			(hide yes)
 			(show_name no)
@@ -11958,7 +11933,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0135")
+					(reference "#PWR0134")
 					(unit 1)
 				)
 			)
@@ -11976,7 +11951,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "634f32f7-0d84-47e1-86be-4601dc9fac26")
-		(property "Reference" "#PWR0128"
+		(property "Reference" "#PWR0127"
 			(at 119.38 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -12037,7 +12012,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0128")
+					(reference "#PWR0127")
 					(unit 1)
 				)
 			)
@@ -12261,7 +12236,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6ec9bd37-f8e6-4117-a261-7d49b31c40eb")
-		(property "Reference" "#PWR0129"
+		(property "Reference" "#PWR0128"
 			(at 125.73 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -12321,7 +12296,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0129")
+					(reference "#PWR0128")
 					(unit 1)
 				)
 			)
@@ -12703,7 +12678,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7db6d475-eddc-4026-900f-8938e3b030f6")
-		(property "Reference" "#PWR0127"
+		(property "Reference" "#PWR0126"
 			(at 114.3 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -12764,7 +12739,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0127")
+					(reference "#PWR0126")
 					(unit 1)
 				)
 			)
@@ -12782,7 +12757,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7fc56f36-3547-497c-a931-a1296ab1bb2f")
-		(property "Reference" "#PWR0105"
+		(property "Reference" "#PWR0104"
 			(at 39.37 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -12843,7 +12818,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0105")
+					(reference "#PWR0104")
 					(unit 1)
 				)
 			)
@@ -13123,7 +13098,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "80ad687a-f7b9-4dde-9afc-7fe2c0665ba1")
-		(property "Reference" "#PWR0114"
+		(property "Reference" "#PWR0113"
 			(at 48.26 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -13183,7 +13158,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0114")
+					(reference "#PWR0113")
 					(unit 1)
 				)
 			)
@@ -13304,7 +13279,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "83992862-eb30-48f4-9e3d-5826851ea979")
-		(property "Reference" "#PWR0116"
+		(property "Reference" "#PWR0115"
 			(at 88.9 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -13364,7 +13339,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0116")
+					(reference "#PWR0115")
 					(unit 1)
 				)
 			)
@@ -14021,6 +13996,92 @@
 		)
 	)
 	(symbol
+		(lib_id "New_Library:XO32")
+		(at 69.85 186.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8d05b6e7-ec57-43b7-a512-d91844826b1b")
+		(property "Reference" "Y1"
+			(at 78.74 180.2698 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "25MHZ"
+			(at 78.74 182.8098 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Oscillator:Oscillator_SMD_EuroQuartz_XO32-4Pin_3.2x2.5mm"
+			(at 87.63 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 67.31 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 69.85 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "aac335ee-ceef-4185-99d5-a0d60849eb73")
+		)
+		(pin "2"
+			(uuid "a09a31d8-dd18-4d00-97aa-1708a700209c")
+		)
+		(pin "3"
+			(uuid "8cf11410-fe9e-42c9-9845-8fa85724bab8")
+		)
+		(pin "1"
+			(uuid "886ec21f-6edb-4e0b-8f8d-c8c0156c1ddc")
+		)
+		(instances
+			(project "BitRex_BM1370_4"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
+					(reference "Y1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 50.8 195.58 0)
 		(unit 1)
@@ -14032,7 +14093,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "90458a97-cc06-4af2-a4fd-587092f3fbef")
-		(property "Reference" "#PWR0125"
+		(property "Reference" "#PWR0124"
 			(at 50.8 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -14092,7 +14153,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0125")
+					(reference "#PWR0124")
 					(unit 1)
 				)
 			)
@@ -14316,7 +14377,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "982b1763-35cf-40b1-a7cf-46cdea51f792")
-		(property "Reference" "#PWR0152"
+		(property "Reference" "#PWR0151"
 			(at 354.33 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -14376,7 +14437,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0152")
+					(reference "#PWR0151")
 					(unit 1)
 				)
 			)
@@ -14394,7 +14455,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "99f6fd69-ec06-4c19-a87e-180b1efc39a7")
-		(property "Reference" "#PWR0126"
+		(property "Reference" "#PWR0125"
 			(at 69.85 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -14454,7 +14515,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0126")
+					(reference "#PWR0125")
 					(unit 1)
 				)
 			)
@@ -14576,7 +14637,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9e4c6e6e-96ab-4a75-9faf-469ff35d790b")
-		(property "Reference" "#PWR0120"
+		(property "Reference" "#PWR0118"
 			(at 163.83 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -14636,7 +14697,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0120")
+					(reference "#PWR0118")
 					(unit 1)
 				)
 			)
@@ -14654,7 +14715,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9f8bcdbd-b8c4-4060-994d-0567c1933384")
-		(property "Reference" "#PWR0148"
+		(property "Reference" "#PWR0147"
 			(at 135.89 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -14714,7 +14775,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0148")
+					(reference "#PWR0147")
 					(unit 1)
 				)
 			)
@@ -14732,7 +14793,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9feb1e3b-e745-4bfb-9d2f-bc11aae24ca3")
-		(property "Reference" "#PWR0140"
+		(property "Reference" "#PWR0139"
 			(at 447.04 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -14793,7 +14854,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0140")
+					(reference "#PWR0139")
 					(unit 1)
 				)
 			)
@@ -14976,178 +15037,6 @@
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
 					(reference "C101")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "New_Library:BM1370_mode1")
-		(at 163.83 186.69 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a525d20e-efb5-4efa-bbdd-e838df9da260")
-		(property "Reference" "U10"
-			(at 165.9733 161.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "BM1370_mode1"
-			(at 165.9733 163.83 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "My_Library:BM1370"
-			(at 180.34 219.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 156.21 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 163.83 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "6"
-			(uuid "7e791baa-1864-475c-b82a-2717c7215a91")
-		)
-		(pin "4"
-			(uuid "12d50117-4ce7-4b80-a0dd-95ce4b975a04")
-		)
-		(pin "15"
-			(uuid "b9a28f24-cec7-4288-ac40-811ec42fa1ca")
-		)
-		(pin "22"
-			(uuid "212c1f0b-8975-47b3-8585-bf0e1f2693fb")
-		)
-		(pin "27"
-			(uuid "28345cf8-ea39-47a9-b776-68b616c27668")
-		)
-		(pin "2"
-			(uuid "112584a0-b951-4ca8-beab-14e80ec25d16")
-		)
-		(pin "23"
-			(uuid "113fa73e-a882-4549-bc89-6880a9941f42")
-		)
-		(pin "5"
-			(uuid "83791c2e-b090-44cd-8ff4-0b69d158d7ab")
-		)
-		(pin "24"
-			(uuid "14c6059e-1ae0-4801-aa93-da9f60fdf216")
-		)
-		(pin "16"
-			(uuid "2080ba62-af30-4555-a61a-37371ebb3495")
-		)
-		(pin "26"
-			(uuid "f105d98b-6484-40d4-9fad-0ff3a8cffac4")
-		)
-		(pin "8"
-			(uuid "bd1c071d-21c4-412a-9311-82a5a98a5809")
-		)
-		(pin "10"
-			(uuid "e3a751ba-5857-4106-978c-368801681c7c")
-		)
-		(pin "12"
-			(uuid "614af9b0-85f6-4c87-a584-2f8e524d0097")
-		)
-		(pin "7"
-			(uuid "57982871-f658-4d37-923d-6bb2626108f4")
-		)
-		(pin "13"
-			(uuid "d658f191-68c8-4fd5-b204-42df5f1a2a1e")
-		)
-		(pin "1"
-			(uuid "911df8bf-ae04-4ee3-ae29-3b447465841e")
-		)
-		(pin "3"
-			(uuid "59da0a06-e375-42fd-a6a6-6afac0a75a1c")
-		)
-		(pin "14"
-			(uuid "80ed3ff1-f752-45aa-9238-e6fc7397b561")
-		)
-		(pin "17"
-			(uuid "f03fe530-8ac7-4af4-841c-b6df52592b3b")
-		)
-		(pin "18"
-			(uuid "ba4993df-5641-43ec-8bc0-6fbbc98ff400")
-		)
-		(pin "19"
-			(uuid "584eb22c-a6d7-47ec-9c14-e3495b2e626b")
-		)
-		(pin "9"
-			(uuid "542b1810-8a34-48bc-b98a-83f85799f501")
-		)
-		(pin "20"
-			(uuid "c0198be5-730b-4f15-907a-15efc581ce61")
-		)
-		(pin "11"
-			(uuid "400a222d-a24f-47a2-9101-a348b0da5431")
-		)
-		(pin "21"
-			(uuid "4426d2ef-0618-4c07-b039-ea232677a6b0")
-		)
-		(pin "25"
-			(uuid "1bfb1603-48d6-4ddb-9ed8-8858b52b8dbf")
-		)
-		(pin "28"
-			(uuid "c22bed98-dcfb-496a-93f0-6b9627543c58")
-		)
-		(pin "29"
-			(uuid "c637a699-8327-4eaa-8277-c2ebcfe585c7")
-		)
-		(pin "30"
-			(uuid "b0ee03b2-d9c6-47ae-a7aa-26ed0295ad0a")
-		)
-		(pin "31"
-			(uuid "5a13f2b9-6c6b-440a-aa7c-aca04dc906dc")
-		)
-		(pin "32"
-			(uuid "914d15ac-92d1-4289-9c1f-8ed8c2fca130")
-		)
-		(instances
-			(project "BitRex_BM1370_4"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "U10")
 					(unit 1)
 				)
 			)
@@ -15360,6 +15249,178 @@
 		)
 	)
 	(symbol
+		(lib_id "New_Library:BM1370_mode1")
+		(at 491.49 186.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a62df2cd-2136-4208-a39d-b75fe65c4425")
+		(property "Reference" "U12"
+			(at 493.6333 161.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BM1370_mode1"
+			(at 493.6333 163.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 508 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 483.87 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 491.49 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "9"
+			(uuid "66726423-d654-4a5a-b5b2-d55d737f0236")
+		)
+		(pin "2"
+			(uuid "ebf22a2a-eede-467f-93f3-0fbccd92ad7a")
+		)
+		(pin "21"
+			(uuid "f3bf8082-1acd-4e65-b7d8-b8dfa2dac959")
+		)
+		(pin "24"
+			(uuid "825c5c46-7412-4167-aed0-ba9c999e8784")
+		)
+		(pin "28"
+			(uuid "73a7c165-d223-4b70-a5cb-4a291693ac36")
+		)
+		(pin "23"
+			(uuid "4882c54f-f6ab-4ad0-ad52-0ce14f9fc5ea")
+		)
+		(pin "12"
+			(uuid "eae99cda-9679-4d7b-aa80-91eeae51c74e")
+		)
+		(pin "3"
+			(uuid "9cae37f9-52fe-4883-8e00-f473e0b3be2a")
+		)
+		(pin "16"
+			(uuid "a1767fdb-8c7c-459a-b273-3581b5db628d")
+		)
+		(pin "4"
+			(uuid "1268bf80-a6ce-4173-b383-5a6c74a90ed2")
+		)
+		(pin "25"
+			(uuid "e2a29325-fb6a-44f8-90fd-9b4c48aa08d4")
+		)
+		(pin "26"
+			(uuid "3d54e51e-b195-4915-8bcf-d84f30fb249d")
+		)
+		(pin "7"
+			(uuid "97eba68e-29e9-45c9-b10a-5a06dc424750")
+		)
+		(pin "5"
+			(uuid "8c7a4593-ef8b-4b2e-9e7e-972b2fce13f6")
+		)
+		(pin "10"
+			(uuid "4582c9d8-b911-4556-9302-5afa9c16e014")
+		)
+		(pin "1"
+			(uuid "7230354f-8175-458d-8869-1bf27b9e28c5")
+		)
+		(pin "8"
+			(uuid "37aedc6d-ffca-468f-9f24-7540fe3ab68f")
+		)
+		(pin "11"
+			(uuid "81d09832-88d1-4183-90bc-b72bd01b72c8")
+		)
+		(pin "6"
+			(uuid "74343895-5de2-45df-b003-0f458d5b6c79")
+		)
+		(pin "14"
+			(uuid "04554f24-cdcd-459a-b1f3-9ee57b8c2958")
+		)
+		(pin "15"
+			(uuid "d80f0edf-6db7-4b81-b56b-bf04ffe9c7cc")
+		)
+		(pin "18"
+			(uuid "771ec096-463b-4aa3-8258-f6b7e7e85644")
+		)
+		(pin "17"
+			(uuid "c6f6be5f-95da-43d9-9120-73ee9c107484")
+		)
+		(pin "19"
+			(uuid "d7b8afb9-723a-4963-ba42-94afd47b2a70")
+		)
+		(pin "13"
+			(uuid "b8f4cfdc-7c67-4245-af34-fe6bacbbfd16")
+		)
+		(pin "20"
+			(uuid "ae70af0e-4bb4-48ae-a7b9-32bc36f93b0d")
+		)
+		(pin "22"
+			(uuid "18b4ba0c-b83c-4a16-bbf4-1f40e1e07faf")
+		)
+		(pin "27"
+			(uuid "6c34e363-4ef8-4c2e-8213-d3e130719b0e")
+		)
+		(pin "29"
+			(uuid "0ad2dc2c-1172-42c7-9e5d-e75861e64232")
+		)
+		(pin "31"
+			(uuid "e4a4bee7-69c4-473b-8105-1ba3cb119944")
+		)
+		(pin "32"
+			(uuid "54c3c001-018f-4eb1-b8e3-0113f5572b53")
+		)
+		(pin "30"
+			(uuid "6bb38f73-d909-47f6-94fe-0d9704a9a8f5")
+		)
+		(instances
+			(project "BitRex_BM1370_4"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
+					(reference "U12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 337.82 203.2 0)
 		(mirror y)
@@ -15434,124 +15495,6 @@
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
 					(reference "R31")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Oscillator:ASDMB-xxxMHz")
-		(at 67.31 186.69 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a73c466f-39d0-4bbf-a044-87fe5efe650b")
-		(property "Reference" "U9"
-			(at 63.5 180.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "25MHz"
-			(at 63.5 193.04 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Oscillator:Oscillator_SMD_EuroQuartz_XO32-4Pin_3.2x2.5mm"
-			(at 67.31 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 74.93 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "LFSPXO076024"
-			(at 67.31 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Distributor" "D"
-			(at 67.31 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "LFSPXO076024REEL"
-			(at 67.31 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "OrderNr" "1923-1664-1-ND"
-			(at 67.31 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7cb685e4-a272-430b-a5d4-5c410db35876")
-		)
-		(pin "2"
-			(uuid "cc6be87f-0a71-4d91-bd50-382b749f6e82")
-		)
-		(pin "3"
-			(uuid "218d60c1-70ea-4487-ad59-6e60828b1c8a")
-		)
-		(pin "4"
-			(uuid "82f27f7c-bc2e-415f-89a8-d9294e612b63")
-		)
-		(instances
-			(project "BitRex_BM1370_4"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "U9")
 					(unit 1)
 				)
 			)
@@ -15638,7 +15581,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 49.53 127 0)
+		(at 49.53 146.05 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15648,8 +15591,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "aa39b53e-589e-4cea-86b5-bdb83951cac5")
-		(property "Reference" "#PWR0117"
-			(at 49.53 133.35 0)
+		(property "Reference" "#PWR0120"
+			(at 49.53 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15660,7 +15603,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 49.53 132.08 0)
+			(at 49.53 151.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15670,7 +15613,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 49.53 127 0)
+			(at 49.53 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15681,7 +15624,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 49.53 127 0)
+			(at 49.53 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15692,7 +15635,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 49.53 127 0)
+			(at 49.53 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15708,7 +15651,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0117")
+					(reference "#PWR0120")
 					(unit 1)
 				)
 			)
@@ -15987,7 +15930,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ad18e773-c17c-4b3b-8735-6012e3f3d784")
-		(property "Reference" "#PWR0138"
+		(property "Reference" "#PWR0137"
 			(at 416.56 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -16047,7 +15990,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0138")
+					(reference "#PWR0137")
 					(unit 1)
 				)
 			)
@@ -16065,7 +16008,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ad8d2f3a-49c4-48b3-84ee-38cc0f20bf0a")
-		(property "Reference" "#PWR0115"
+		(property "Reference" "#PWR0114"
 			(at 58.42 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -16125,7 +16068,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0115")
+					(reference "#PWR0114")
 					(unit 1)
 				)
 			)
@@ -16143,7 +16086,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "add1fbd8-4943-4908-9e0f-f24eaf3c0656")
-		(property "Reference" "#PWR0145"
+		(property "Reference" "#PWR0144"
 			(at 273.05 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -16203,7 +16146,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0145")
+					(reference "#PWR0144")
 					(unit 1)
 				)
 			)
@@ -16307,6 +16250,178 @@
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
 					(reference "C117")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "New_Library:BM1370_mode1")
+		(at 273.05 186.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b04ec167-2b60-4c3b-bb78-c6dc6e4bc88a")
+		(property "Reference" "U10"
+			(at 275.1933 161.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BM1370_mode1"
+			(at 275.1933 163.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 289.56 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 265.43 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 273.05 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "12"
+			(uuid "65515d4e-b3a1-43b8-851c-4a3d13ffcec4")
+		)
+		(pin "5"
+			(uuid "c1e97899-6a4f-4fe6-a628-0e1b76a77c9f")
+		)
+		(pin "9"
+			(uuid "1aa67616-d01b-4cbb-973c-28080c6d2b86")
+		)
+		(pin "11"
+			(uuid "a41b7495-8f11-49e7-abbe-2d8f4f1e0862")
+		)
+		(pin "10"
+			(uuid "17d03623-ece1-424a-b738-7a34469ec286")
+		)
+		(pin "14"
+			(uuid "aaf9d06f-3199-4a0a-bb7a-8e1c79148578")
+		)
+		(pin "2"
+			(uuid "a48ef7c7-2a3c-476e-ad86-64bda9f0a358")
+		)
+		(pin "3"
+			(uuid "d0a2ea93-b217-4a17-8a75-115c3345d24d")
+		)
+		(pin "4"
+			(uuid "b2b330e0-1571-40a6-baed-bca5d9e7c16f")
+		)
+		(pin "7"
+			(uuid "9ddbf0ca-4c02-4541-b35c-506a868d9c03")
+		)
+		(pin "6"
+			(uuid "031025c8-b3e5-4002-b4c1-d5a6bcbbfe3b")
+		)
+		(pin "1"
+			(uuid "30698cdb-41c0-4e09-931e-f7a7abbf1edd")
+		)
+		(pin "8"
+			(uuid "f79ff410-d939-4bed-a256-45735537b547")
+		)
+		(pin "26"
+			(uuid "6f350d32-3d50-4c1a-9f1b-ec06cdad313e")
+		)
+		(pin "23"
+			(uuid "bbbbd9f9-cad4-4af2-8649-72aeddab97ae")
+		)
+		(pin "13"
+			(uuid "19e86e98-a112-4e4c-9f42-592a6768d8af")
+		)
+		(pin "20"
+			(uuid "2254325b-149e-46a9-8c07-03a74cc3ba50")
+		)
+		(pin "29"
+			(uuid "e78c8f5e-a701-4b00-aeb7-781c7ed202a3")
+		)
+		(pin "30"
+			(uuid "ceb79531-9285-47b2-9017-20de0e240278")
+		)
+		(pin "28"
+			(uuid "41d554c3-f2f9-48c9-a2da-ade5f36ce949")
+		)
+		(pin "32"
+			(uuid "7dacdb21-fb0e-4d4f-9f0e-d924031c5b7b")
+		)
+		(pin "21"
+			(uuid "9802b88c-5cb0-4849-9b1e-e0c11b583db3")
+		)
+		(pin "22"
+			(uuid "ca595c1e-4d92-46ad-962a-16df18f4b65e")
+		)
+		(pin "16"
+			(uuid "bd4399ae-83e6-45b5-82af-83121934bfc3")
+		)
+		(pin "25"
+			(uuid "786b6998-3d51-4080-95ce-5d47319017a6")
+		)
+		(pin "18"
+			(uuid "b548f5e1-9b2f-4d2c-8c72-ac1bd987ca49")
+		)
+		(pin "17"
+			(uuid "7be443d3-5238-494c-a697-a0c97595efb5")
+		)
+		(pin "24"
+			(uuid "5522ed63-8dfe-4c26-8f24-c948d1edc5a1")
+		)
+		(pin "31"
+			(uuid "cc57efd4-5655-4299-8f2d-702e6eb80076")
+		)
+		(pin "19"
+			(uuid "09d7d692-280b-4ff9-91bf-40163235e1f6")
+		)
+		(pin "15"
+			(uuid "7c7926cd-6d81-4210-8301-5be9a5294ab4")
+		)
+		(pin "27"
+			(uuid "089e4590-c784-488a-974a-777e6df0e558")
+		)
+		(instances
+			(project "BitRex_BM1370_4"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
+					(reference "U10")
 					(unit 1)
 				)
 			)
@@ -16530,7 +16645,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b63f013e-2871-4e37-927d-8407651c932b")
-		(property "Reference" "#PWR0141"
+		(property "Reference" "#PWR0140"
 			(at 453.39 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -16590,7 +16705,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0141")
+					(reference "#PWR0140")
 					(unit 1)
 				)
 			)
@@ -16608,7 +16723,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b85f962a-a42c-48de-ae1c-0598e71ea8b6")
-		(property "Reference" "#PWR0150"
+		(property "Reference" "#PWR0149"
 			(at 245.11 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -16668,7 +16783,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0150")
+					(reference "#PWR0149")
 					(unit 1)
 				)
 			)
@@ -17142,7 +17257,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c36d1a50-3e52-4aa2-9e4d-db877fa8ecfb")
-		(property "Reference" "#PWR0109"
+		(property "Reference" "#PWR0108"
 			(at 66.04 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -17202,7 +17317,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0109")
+					(reference "#PWR0108")
 					(unit 1)
 				)
 			)
@@ -17220,7 +17335,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c49c726e-3272-4c20-94b2-cf3b0f748562")
-		(property "Reference" "#PWR0130"
+		(property "Reference" "#PWR0129"
 			(at 198.12 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -17280,7 +17395,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0130")
+					(reference "#PWR0129")
 					(unit 1)
 				)
 			)
@@ -17390,7 +17505,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c8d49cbb-830f-4426-a7ad-57dbe29405f5")
-		(property "Reference" "#PWR0132"
+		(property "Reference" "#PWR0131"
 			(at 228.6 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -17451,7 +17566,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0132")
+					(reference "#PWR0131")
 					(unit 1)
 				)
 			)
@@ -17469,7 +17584,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cb45b9c8-bc00-473d-b773-485a428680a3")
-		(property "Reference" "#PWR0134"
+		(property "Reference" "#PWR0133"
 			(at 307.34 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -17529,7 +17644,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0134")
+					(reference "#PWR0133")
 					(unit 1)
 				)
 			)
@@ -18117,7 +18232,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d6a791ca-8f19-4863-9ba4-0a64162267d8")
-		(property "Reference" "#PWR0153"
+		(property "Reference" "#PWR0152"
 			(at 410.21 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -18177,7 +18292,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0153")
+					(reference "#PWR0152")
 					(unit 1)
 				)
 			)
@@ -18195,7 +18310,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d7f8f478-d0a3-46d8-8936-e72a5c48ea3b")
-		(property "Reference" "#PWR0149"
+		(property "Reference" "#PWR0148"
 			(at 191.77 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -18255,7 +18370,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0149")
+					(reference "#PWR0148")
 					(unit 1)
 				)
 			)
@@ -18376,7 +18491,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "de4ee417-7615-43ca-acf7-46b99cadfef2")
-		(property "Reference" "#PWR0155"
+		(property "Reference" "#PWR0154"
 			(at 519.43 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -18436,7 +18551,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0155")
+					(reference "#PWR0154")
 					(unit 1)
 				)
 			)
@@ -18454,7 +18569,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e080ea91-396c-4821-b4cf-610dee421c9f")
-		(property "Reference" "#PWR0146"
+		(property "Reference" "#PWR0145"
 			(at 382.27 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -18514,7 +18629,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0146")
+					(reference "#PWR0145")
 					(unit 1)
 				)
 			)
@@ -18533,7 +18648,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e16c8a66-4fab-4b0f-9229-e52f861008a7")
-		(property "Reference" "#PWR0108"
+		(property "Reference" "#PWR0107"
 			(at 44.45 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -18616,7 +18731,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0108")
+					(reference "#PWR0107")
 					(unit 1)
 				)
 			)
@@ -19046,7 +19161,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e462985f-647f-4e44-970c-de49deb601a0")
-		(property "Reference" "#PWR0119"
+		(property "Reference" "#PWR0117"
 			(at 48.26 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -19129,7 +19244,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0119")
+					(reference "#PWR0117")
 					(unit 1)
 				)
 			)
@@ -19147,7 +19262,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e98429f8-e125-465b-8fd2-523b962b0fc8")
-		(property "Reference" "#PWR0154"
+		(property "Reference" "#PWR0153"
 			(at 463.55 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -19207,7 +19322,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0154")
+					(reference "#PWR0153")
 					(unit 1)
 				)
 			)
@@ -19225,7 +19340,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e9a175b0-b25d-4945-b5bb-6e4924b9bdb5")
-		(property "Reference" "#PWR0147"
+		(property "Reference" "#PWR0146"
 			(at 491.49 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -19285,7 +19400,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0147")
+					(reference "#PWR0146")
 					(unit 1)
 				)
 			)
@@ -19303,7 +19418,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ea092305-f3cf-4051-b58d-ed36c20258a3")
-		(property "Reference" "#PWR0137"
+		(property "Reference" "#PWR0136"
 			(at 344.17 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -19363,7 +19478,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0137")
+					(reference "#PWR0136")
 					(unit 1)
 				)
 			)
@@ -19642,7 +19757,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f46c036d-571c-4ca2-aeff-8711c5f79273")
-		(property "Reference" "#PWR0136"
+		(property "Reference" "#PWR0135"
 			(at 337.82 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -19703,7 +19818,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0136")
+					(reference "#PWR0135")
 					(unit 1)
 				)
 			)
@@ -19892,178 +20007,6 @@
 		)
 	)
 	(symbol
-		(lib_id "New_Library:BM1370_mode1")
-		(at 491.49 186.69 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f6a32e15-8929-4e1c-ac35-f161a9753ee0")
-		(property "Reference" "U13"
-			(at 493.6333 161.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "BM1370_mode1"
-			(at 493.6333 163.83 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "My_Library:BM1370"
-			(at 508 219.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 483.87 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 491.49 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "6"
-			(uuid "118c512e-86d9-427a-96b9-fc98d24fa01a")
-		)
-		(pin "4"
-			(uuid "2607d5ef-e3c0-4699-948e-1675c5bf6e63")
-		)
-		(pin "15"
-			(uuid "af9c04d9-09cc-46dc-9819-a9844bbf2aae")
-		)
-		(pin "22"
-			(uuid "770297b7-1a4c-418f-8e29-bd618eaa2d68")
-		)
-		(pin "27"
-			(uuid "6edf5850-0d6e-4024-9de5-86e3c1f8a1d6")
-		)
-		(pin "2"
-			(uuid "deaccc31-ca4a-41a6-9444-b6180c680272")
-		)
-		(pin "23"
-			(uuid "005baa3a-7cf7-4b66-abcc-25e16293acaf")
-		)
-		(pin "5"
-			(uuid "e601db78-e144-44fa-9123-282b6dafed17")
-		)
-		(pin "24"
-			(uuid "b81d3693-db95-4e3b-a859-04994d674da4")
-		)
-		(pin "16"
-			(uuid "3c4bef22-09dd-486c-9245-6ac1d5df60a2")
-		)
-		(pin "26"
-			(uuid "837838a3-86a9-4437-af34-47f319018a3a")
-		)
-		(pin "8"
-			(uuid "edd57883-6c5c-4208-bb46-e0f0037aeb47")
-		)
-		(pin "10"
-			(uuid "e50b636f-2546-4dc0-8536-39d70412e51a")
-		)
-		(pin "12"
-			(uuid "4a62f70d-915b-449a-bd34-91d601771c2b")
-		)
-		(pin "7"
-			(uuid "e624326f-05e3-4ecb-b276-8e5ef519b7cb")
-		)
-		(pin "13"
-			(uuid "f63833ce-3e3f-4ee3-b6f6-581d70e261fe")
-		)
-		(pin "1"
-			(uuid "053d7a03-45d7-49d2-92d4-e4ed25609e8f")
-		)
-		(pin "3"
-			(uuid "78b6c7f3-0a4f-4ea7-bf21-839e0480e67a")
-		)
-		(pin "14"
-			(uuid "6e9b6047-44a0-4e1b-bd09-d04b564b7934")
-		)
-		(pin "17"
-			(uuid "37a471ee-5893-4301-bee7-668f43bf59ea")
-		)
-		(pin "18"
-			(uuid "7da4c51c-2363-4a2e-975a-84edd4ff9178")
-		)
-		(pin "19"
-			(uuid "e993e2e2-d3f1-4f10-b4d9-3cb55c6431d3")
-		)
-		(pin "9"
-			(uuid "8ed838d3-3ee0-4aea-813c-8cd9fd22b1a1")
-		)
-		(pin "20"
-			(uuid "4fcf0793-797e-4d0c-ab81-87cd37ec1baf")
-		)
-		(pin "11"
-			(uuid "17f8d7d6-b123-4c63-932c-a6f32b6c6997")
-		)
-		(pin "21"
-			(uuid "67e3ee1d-74c4-45fe-ae2c-0db28068f220")
-		)
-		(pin "25"
-			(uuid "6ddbc4b5-f426-433d-b237-d5a1865705b9")
-		)
-		(pin "28"
-			(uuid "d3b2bcde-3595-42b6-857c-89ba5367e58c")
-		)
-		(pin "29"
-			(uuid "ff64dbc5-93a1-4dca-a8d5-0331d26ea2d5")
-		)
-		(pin "30"
-			(uuid "150b11ba-635c-47a6-b732-854d295939e6")
-		)
-		(pin "31"
-			(uuid "a6e0a4a3-699b-4c75-8a4a-66aa0578b34b")
-		)
-		(pin "32"
-			(uuid "16e172c0-9260-4bea-bc6b-61057b55c6b9")
-		)
-		(instances
-			(project "BitRex_BM1370_4"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "U13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 535.94 160.02 90)
 		(unit 1)
@@ -20177,7 +20120,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f7705dee-3ef5-4dd7-adc9-a1e772faf0d3")
-		(property "Reference" "#PWR0110"
+		(property "Reference" "#PWR0109"
 			(at 88.9 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -20238,7 +20181,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0110")
+					(reference "#PWR0109")
 					(unit 1)
 				)
 			)
@@ -20543,7 +20486,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f9224a95-3013-45e7-aad3-1360fc9b49e6")
-		(property "Reference" "#PWR0133"
+		(property "Reference" "#PWR0132"
 			(at 234.95 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -20603,7 +20546,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/4cf9c075-d009-4c35-9949-adda70ae20c7"
-					(reference "#PWR0133")
+					(reference "#PWR0132")
 					(unit 1)
 				)
 			)
