@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "E:\\NERD\\002-Proj\\001-BitRex\\008-BitRex_BM1370_4\\BitRex_BM1370_4.kicad_sch")
-		(date "2026-12-26T21:26:23")
+		(date "2026-12-26T21:37:28")
 		(tool "Eeschema 10.0.3")
 		(sheet
 			(number "1")
