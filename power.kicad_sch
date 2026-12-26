@@ -9926,7 +9926,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "03a0e1a3-4e75-4b4c-bed6-d53c5680d921")
-		(property "Reference" "R8"
+		(property "Reference" "R10"
 			(at 45.72 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10038,7 +10038,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "R8")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -10056,7 +10056,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "03f92d0e-aeac-4d59-9619-b156188b14c5")
-		(property "Reference" "C120"
+		(property "Reference" "C66"
 			(at 192.278 211.074 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10131,7 +10131,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C120")
+					(reference "C66")
 					(unit 1)
 				)
 			)
@@ -10148,7 +10148,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "053e85f0-b469-45e7-86cb-b498053dc8a1")
-		(property "Reference" "C136"
+		(property "Reference" "C16"
 			(at 384.81 36.83 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10223,7 +10223,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C136")
+					(reference "C16")
 					(unit 1)
 				)
 			)
@@ -10241,7 +10241,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "059bdceb-0d6a-44f0-be85-ea3688e0a01c")
-		(property "Reference" "C20"
+		(property "Reference" "C40"
 			(at 92.71 119.38 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10355,7 +10355,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C20")
+					(reference "C40")
 					(unit 1)
 				)
 			)
@@ -10372,7 +10372,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "05d5a98f-6ecc-4ba3-b2e3-13fe7b4022c3")
-		(property "Reference" "#PWR039"
+		(property "Reference" "#PWR060"
 			(at 50.8 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -10449,7 +10449,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR039")
+					(reference "#PWR060")
 					(unit 1)
 				)
 			)
@@ -10466,7 +10466,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "07352ce1-6c72-4456-ad48-67b8e4a422b1")
-		(property "Reference" "C15"
+		(property "Reference" "C35"
 			(at 55.245 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10580,7 +10580,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C15")
+					(reference "C35")
 					(unit 1)
 				)
 			)
@@ -10597,7 +10597,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "079005c3-cf64-4f14-9f8b-6d78f43adeac")
-		(property "Reference" "#PWR047"
+		(property "Reference" "#PWR067"
 			(at 96.52 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -10674,7 +10674,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR047")
+					(reference "#PWR067")
 					(unit 1)
 				)
 			)
@@ -10691,7 +10691,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "07ed5585-c070-4545-9778-08e53d73169e")
-		(property "Reference" "#FLG08"
+		(property "Reference" "#FLG010"
 			(at 118.745 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -10769,7 +10769,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#FLG08")
+					(reference "#FLG010")
 					(unit 1)
 				)
 			)
@@ -10786,7 +10786,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0d1f6ec6-7e7c-4801-b69f-31fd75417c72")
-		(property "Reference" "#PWR062"
+		(property "Reference" "#PWR087"
 			(at 60.96 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -10863,7 +10863,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR062")
+					(reference "#PWR087")
 					(unit 1)
 				)
 			)
@@ -10880,7 +10880,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0d8a0584-37d9-4945-aa7c-ca291239334a")
-		(property "Reference" "#PWR0169"
+		(property "Reference" "#PWR073"
 			(at 259.08 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -10951,7 +10951,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR0169")
+					(reference "#PWR073")
 					(unit 1)
 				)
 			)
@@ -10969,7 +10969,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "11143045-88ac-4d22-ac49-c807ef9b06d0")
-		(property "Reference" "#PWR072"
+		(property "Reference" "#PWR0104"
 			(at 138.43 271.78 0)
 			(hide yes)
 			(show_name no)
@@ -11046,7 +11046,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR072")
+					(reference "#PWR0104")
 					(unit 1)
 				)
 			)
@@ -11284,7 +11284,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "11af1429-4b51-4c25-bb99-0d7941936c0d")
-		(property "Reference" "#PWR0167"
+		(property "Reference" "#PWR071"
 			(at 236.22 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -11355,7 +11355,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR0167")
+					(reference "#PWR071")
 					(unit 1)
 				)
 			)
@@ -11373,7 +11373,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1534be3c-9a33-4b49-a46e-531a23b1a3a1")
-		(property "Reference" "R38"
+		(property "Reference" "R19"
 			(at 192.024 139.446 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11479,7 +11479,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "R38")
+					(reference "R19")
 					(unit 1)
 				)
 			)
@@ -11497,7 +11497,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "15d4fe96-7696-4ebb-9ef6-91040858046a")
-		(property "Reference" "C144"
+		(property "Reference" "C49"
 			(at 311.912 139.446 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11572,7 +11572,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C144")
+					(reference "C49")
 					(unit 1)
 				)
 			)
@@ -11589,7 +11589,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1a16719d-9442-4e8c-9c6c-d734cc80a787")
-		(property "Reference" "#PWR0187"
+		(property "Reference" "#PWR026"
 			(at 294.64 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -11660,7 +11660,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR0187")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -11800,7 +11800,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1bdd2184-727e-4c41-ac7a-d66bf2a23455")
-		(property "Reference" "#PWR0184"
+		(property "Reference" "#PWR016"
 			(at 264.16 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -11871,7 +11871,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR0184")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -11984,7 +11984,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1e28e83d-b5df-40c3-9ff7-b31cba03174d")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR035"
 			(at 60.96 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -12061,7 +12061,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR019")
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -12078,7 +12078,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1e3fa7b5-ce68-4782-a39f-33a6014672e7")
-		(property "Reference" "C131"
+		(property "Reference" "C11"
 			(at 293.37 43.18 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12153,7 +12153,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C131")
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -12171,7 +12171,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1e5ab0ab-ec02-488c-9441-8838eac736c7")
-		(property "Reference" "U4"
+		(property "Reference" "U6"
 			(at 63.5 243.84 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12286,7 +12286,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "U4")
+					(reference "U6")
 					(unit 1)
 				)
 			)
@@ -12303,7 +12303,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1f431284-66d5-4ea3-97a3-069565ed134e")
-		(property "Reference" "#FLG05"
+		(property "Reference" "#FLG07"
 			(at 110.49 109.855 0)
 			(hide yes)
 			(show_name no)
@@ -12381,7 +12381,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#FLG05")
+					(reference "#FLG07")
 					(unit 1)
 				)
 			)
@@ -12399,7 +12399,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "20102dd1-5cf7-4614-af49-d171fd0f3780")
-		(property "Reference" "C122"
+		(property "Reference" "C55"
 			(at 245.11 184.15 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12474,7 +12474,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C122")
+					(reference "C55")
 					(unit 1)
 				)
 			)
@@ -12491,7 +12491,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "21e01ff3-a7e5-41ff-8808-60bdb8721488")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR021"
 			(at 21.59 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -12568,7 +12568,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR017")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -12585,7 +12585,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "223d7521-8df9-4c54-a3c9-8a1ddf3c578b")
-		(property "Reference" "C127"
+		(property "Reference" "C5"
 			(at 215.392 36.068 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12660,7 +12660,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C127")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -12677,7 +12677,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "243e973e-57c3-4ba5-a4ae-4cd9c067604d")
-		(property "Reference" "C40"
+		(property "Reference" "C70"
 			(at 102.87 255.905 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12791,7 +12791,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C40")
+					(reference "C70")
 					(unit 1)
 				)
 			)
@@ -12916,7 +12916,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "255a4cb9-6e99-4bb5-9f1c-127261ac8e2d")
-		(property "Reference" "U18"
+		(property "Reference" "U4"
 			(at 222.25 170.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13055,7 +13055,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "U18")
+					(reference "U4")
 					(unit 1)
 				)
 			)
@@ -13072,7 +13072,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "25e6062d-dd75-4325-a3f9-0ed8880bc367")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR039"
 			(at 134.62 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -13149,7 +13149,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR026")
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -13166,7 +13166,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2881f36f-eadc-40c6-937c-bd08ba086a7e")
-		(property "Reference" "C129"
+		(property "Reference" "C8"
 			(at 251.206 43.434 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13274,7 +13274,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C129")
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -13292,7 +13292,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2942d414-8f25-416d-a063-9db3c2bcd130")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR03"
 			(at 25.4 15.24 0)
 			(hide yes)
 			(show_name no)
@@ -13370,7 +13370,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR05")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -13387,7 +13387,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "29856da4-8532-4d36-a87f-1c052761f01a")
-		(property "Reference" "C10"
+		(property "Reference" "C7"
 			(at 242.316 43.434 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13501,7 +13501,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C10")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -13519,7 +13519,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2a6e6a9e-9c95-4757-aa89-c5c0113602eb")
-		(property "Reference" "C124"
+		(property "Reference" "C65"
 			(at 262.89 205.74 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13594,7 +13594,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C124")
+					(reference "C65")
 					(unit 1)
 				)
 			)
@@ -13612,7 +13612,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2bb982af-2eaf-409f-ad6f-faa1fe99871f")
-		(property "Reference" "R14"
+		(property "Reference" "R18"
 			(at 113.03 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13676,7 +13676,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "R14")
+					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -13786,7 +13786,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2d65ae88-e3ee-4c70-987a-b3344a2f34ba")
-		(property "Reference" "#PWR054"
+		(property "Reference" "#PWR059"
 			(at 243.84 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -13864,7 +13864,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR054")
+					(reference "#PWR059")
 					(unit 1)
 				)
 			)
@@ -13882,7 +13882,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2dc7c973-dbc8-4dfe-9c0e-3201c56631c8")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR029"
 			(at 130.81 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -13953,7 +13953,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR013")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -13970,7 +13970,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2efd2cb1-c961-46e1-98db-99ed706b8434")
-		(property "Reference" "C116"
+		(property "Reference" "C53"
 			(at 208.28 153.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14078,7 +14078,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C116")
+					(reference "C53")
 					(unit 1)
 				)
 			)
@@ -14095,7 +14095,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2f1a96e0-809a-4cc5-b80f-90c2fd49ed1a")
-		(property "Reference" "#PWR0186"
+		(property "Reference" "#PWR018"
 			(at 294.64 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -14166,7 +14166,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR0186")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -14183,7 +14183,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2f7b0bd6-c2e6-4e46-9313-0ef59266d7cb")
-		(property "Reference" "C130"
+		(property "Reference" "C9"
 			(at 260.096 43.434 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14291,7 +14291,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C130")
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -14308,7 +14308,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2fca0592-b5ef-49ad-8394-124ab6142a83")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR036"
 			(at 67.31 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -14385,7 +14385,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR020")
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)
@@ -14402,7 +14402,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2fca97d9-bd61-41f4-9087-e16d8e23c68f")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR034"
 			(at 50.8 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -14479,7 +14479,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR018")
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
@@ -14496,7 +14496,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "30229dc0-1926-489c-aa54-be0a7bd9fe7b")
-		(property "Reference" "#PWR0170"
+		(property "Reference" "#PWR081"
 			(at 187.96 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -14568,7 +14568,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR0170")
+					(reference "#PWR081")
 					(unit 1)
 				)
 			)
@@ -14586,7 +14586,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "32232e5b-ba07-4e4b-aa77-ce00c1fb4aa1")
-		(property "Reference" "C147"
+		(property "Reference" "C60"
 			(at 306.832 188.976 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14661,7 +14661,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C147")
+					(reference "C60")
 					(unit 1)
 				)
 			)
@@ -14678,7 +14678,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "326cff92-13b0-442f-9b22-5c599b9c783a")
-		(property "Reference" "#PWR045"
+		(property "Reference" "#PWR065"
 			(at 88.9 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -14755,7 +14755,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR045")
+					(reference "#PWR065")
 					(unit 1)
 				)
 			)
@@ -14772,7 +14772,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "328c95bf-b573-4653-9254-fe6c2c03c9e0")
-		(property "Reference" "#PWR033"
+		(property "Reference" "#PWR049"
 			(at 148.59 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -14849,7 +14849,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR033")
+					(reference "#PWR049")
 					(unit 1)
 				)
 			)
@@ -14995,7 +14995,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "34dd356f-b897-4a1a-9370-3b29645bc509")
-		(property "Reference" "C209"
+		(property "Reference" "C46"
 			(at 297.18 139.7 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15092,7 +15092,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C209")
+					(reference "C46")
 					(unit 1)
 				)
 			)
@@ -15109,7 +15109,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3588b513-4223-4331-9dcd-31fcff3773c7")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR025"
 			(at 284.48 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -15186,7 +15186,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR023")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -15203,7 +15203,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "36332e6c-80d1-4502-b248-a078b66bb2f6")
-		(property "Reference" "#PWR035"
+		(property "Reference" "#PWR052"
 			(at 109.22 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -15280,7 +15280,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR035")
+					(reference "#PWR052")
 					(unit 1)
 				)
 			)
@@ -15396,7 +15396,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "399124b4-9145-4dfb-8f4c-3822f4e0fc8b")
-		(property "Reference" "#PWR0181"
+		(property "Reference" "#PWR033"
 			(at 222.25 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -15467,7 +15467,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR0181")
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -15484,7 +15484,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "39add508-f7d1-47b1-b0e8-60098eeb4084")
-		(property "Reference" "R19"
+		(property "Reference" "R22"
 			(at 95.758 193.1416 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15598,7 +15598,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "R19")
+					(reference "R22")
 					(unit 1)
 				)
 			)
@@ -15615,7 +15615,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3b7a8dc4-821e-445b-9c74-e5867b2c7333")
-		(property "Reference" "R20"
+		(property "Reference" "R25"
 			(at 38.608 254.1016 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15729,7 +15729,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "R20")
+					(reference "R25")
 					(unit 1)
 				)
 			)
@@ -15747,7 +15747,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3b7eec44-8005-4ee5-a311-d3440a3beef1")
-		(property "Reference" "C146"
+		(property "Reference" "C59"
 			(at 301.752 188.976 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15822,7 +15822,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C146")
+					(reference "C59")
 					(unit 1)
 				)
 			)
@@ -15839,7 +15839,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3c997109-a098-42cc-9d6b-2931ad5b1996")
-		(property "Reference" "#PWR043"
+		(property "Reference" "#PWR063"
 			(at 110.49 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -15900,7 +15900,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR043")
+					(reference "#PWR063")
 					(unit 1)
 				)
 			)
@@ -15917,7 +15917,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3ccb5e48-419b-47f8-8f23-c614e6ecac79")
-		(property "Reference" "#PWR055"
+		(property "Reference" "#PWR078"
 			(at 49.53 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -15994,7 +15994,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR055")
+					(reference "#PWR078")
 					(unit 1)
 				)
 			)
@@ -16011,7 +16011,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3d2df4f4-073a-4c0f-885c-db3bfc4f3fed")
-		(property "Reference" "#PWR0174"
+		(property "Reference" "#PWR077"
 			(at 207.01 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -16082,7 +16082,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR0174")
+					(reference "#PWR077")
 					(unit 1)
 				)
 			)
@@ -16099,7 +16099,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3e76ee75-439e-490b-ae53-160153a04ee0")
-		(property "Reference" "#PWR0168"
+		(property "Reference" "#PWR076"
 			(at 243.84 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -16171,7 +16171,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR0168")
+					(reference "#PWR076")
 					(unit 1)
 				)
 			)
@@ -16189,7 +16189,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3ea80d70-86e2-452c-a957-d70f144bede1")
-		(property "Reference" "C12"
+		(property "Reference" "C22"
 			(at 27.94 76.835 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16259,7 +16259,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C12")
+					(reference "C22")
 					(unit 1)
 				)
 			)
@@ -16276,7 +16276,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3fb3eedd-be2e-4327-94d1-cac919ab41dd")
-		(property "Reference" "#PWR034"
+		(property "Reference" "#PWR051"
 			(at 101.6 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -16353,7 +16353,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR034")
+					(reference "#PWR051")
 					(unit 1)
 				)
 			)
@@ -16371,7 +16371,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "43240c13-22d5-40fb-a697-067ab83e84f6")
-		(property "Reference" "C143"
+		(property "Reference" "C48"
 			(at 306.832 139.446 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16446,7 +16446,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C143")
+					(reference "C48")
 					(unit 1)
 				)
 			)
@@ -16463,7 +16463,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "459a0994-002f-4265-a6fd-de01bf647c54")
-		(property "Reference" "#FLG07"
+		(property "Reference" "#FLG05"
 			(at 377.19 81.915 0)
 			(hide yes)
 			(show_name no)
@@ -16540,7 +16540,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#FLG07")
+					(reference "#FLG05")
 					(unit 1)
 				)
 			)
@@ -16558,7 +16558,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "47062a16-fc63-4f14-ac9f-9ba9515439e7")
-		(property "Reference" "C119"
+		(property "Reference" "C51"
 			(at 262.89 154.94 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16633,7 +16633,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C119")
+					(reference "C51")
 					(unit 1)
 				)
 			)
@@ -16650,7 +16650,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "47b23966-39e2-42d0-9538-0c43c2a60273")
-		(property "Reference" "C37"
+		(property "Reference" "C63"
 			(at 45.974 194.31 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16764,7 +16764,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C37")
+					(reference "C63")
 					(unit 1)
 				)
 			)
@@ -16781,7 +16781,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4986c3dd-ad54-47c7-bc18-7df9a13501e9")
-		(property "Reference" "C137"
+		(property "Reference" "C17"
 			(at 392.43 36.83 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16856,7 +16856,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C137")
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -16874,7 +16874,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "49bdafcd-caae-42e0-bc9f-0c9811242c4e")
-		(property "Reference" "#PWR0163"
+		(property "Reference" "#PWR070"
 			(at 201.93 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -16946,7 +16946,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR0163")
+					(reference "#PWR070")
 					(unit 1)
 				)
 			)
@@ -17056,7 +17056,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4b406efd-60be-4015-b012-34783573b52a")
-		(property "Reference" "#PWR0183"
+		(property "Reference" "#PWR023"
 			(at 255.27 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -17127,7 +17127,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR0183")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -17146,7 +17146,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4c719d27-e98f-47d5-ae31-b4f476d96f37")
-		(property "Reference" "#PWR058"
+		(property "Reference" "#PWR095"
 			(at 83.82 248.92 0)
 			(hide yes)
 			(show_name no)
@@ -17228,7 +17228,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR058")
+					(reference "#PWR095")
 					(unit 1)
 				)
 			)
@@ -17245,7 +17245,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4d65c0a4-cadd-4e8e-9f5c-8cc037e5202d")
-		(property "Reference" "C39"
+		(property "Reference" "C69"
 			(at 45.72 255.905 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17359,7 +17359,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C39")
+					(reference "C69")
 					(unit 1)
 				)
 			)
@@ -17376,7 +17376,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4d729e5e-d9bc-4e4f-a89d-575d44c5e2fa")
-		(property "Reference" "R12"
+		(property "Reference" "R14"
 			(at 121.92 110.49 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17477,7 +17477,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "R12")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -17494,7 +17494,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4e7591ac-6c90-49bf-9281-c67016778599")
-		(property "Reference" "#PWR0180"
+		(property "Reference" "#PWR011"
 			(at 222.25 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -17565,7 +17565,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR0180")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -17583,7 +17583,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4e8e576f-7d41-4da3-9deb-5790384cf420")
-		(property "Reference" "C19"
+		(property "Reference" "C23"
 			(at 245.11 80.01 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17658,7 +17658,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C19")
+					(reference "C23")
 					(unit 1)
 				)
 			)
@@ -17675,7 +17675,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "56f144ec-0ddb-49b7-b9a0-81e2d3e8a391")
-		(property "Reference" "C7"
+		(property "Reference" "C20"
 			(at 330.2 38.1 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17750,7 +17750,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C7")
+					(reference "C20")
 					(unit 1)
 				)
 			)
@@ -17767,7 +17767,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "57327258-cf92-4f5e-ac46-e08b2bccda93")
-		(property "Reference" "C9"
+		(property "Reference" "C2"
 			(at 192.024 36.576 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17842,7 +17842,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C9")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -17859,7 +17859,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "58a77f40-4911-4d20-9197-2ffd30fed047")
-		(property "Reference" "#FLG011"
+		(property "Reference" "#FLG08"
 			(at 200.66 139.065 0)
 			(hide yes)
 			(show_name no)
@@ -17931,7 +17931,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#FLG011")
+					(reference "#FLG08")
 					(unit 1)
 				)
 			)
@@ -17948,7 +17948,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5ae24fff-acb7-42c6-bbfe-61e9b5fd1843")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR048"
 			(at 142.24 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -18025,7 +18025,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR032")
+					(reference "#PWR048")
 					(unit 1)
 				)
 			)
@@ -18042,7 +18042,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5c533b4b-9c67-47fa-88ed-95bace3d2566")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR046"
 			(at 129.54 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -18120,7 +18120,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR030")
+					(reference "#PWR046")
 					(unit 1)
 				)
 			)
@@ -18137,7 +18137,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5d8ee47a-9a0f-43b1-b4d1-c9aab1f52e88")
-		(property "Reference" "#PWR057"
+		(property "Reference" "#PWR094"
 			(at 44.45 252.73 0)
 			(hide yes)
 			(show_name no)
@@ -18214,7 +18214,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR057")
+					(reference "#PWR094")
 					(unit 1)
 				)
 			)
@@ -18231,7 +18231,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5e914f2e-3de9-46df-a793-836848f12039")
-		(property "Reference" "#PWR064"
+		(property "Reference" "#PWR089"
 			(at 93.98 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -18308,7 +18308,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR064")
+					(reference "#PWR089")
 					(unit 1)
 				)
 			)
@@ -18325,7 +18325,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5ec7187f-bc4d-47ba-8437-d6734f2bb02a")
-		(property "Reference" "#PWR061"
+		(property "Reference" "#PWR086"
 			(at 49.53 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -18402,7 +18402,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR061")
+					(reference "#PWR086")
 					(unit 1)
 				)
 			)
@@ -18419,7 +18419,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "60d0faa8-a975-48cb-9ec0-633d1cbe0be3")
-		(property "Reference" "R21"
+		(property "Reference" "R24"
 			(at 95.758 203.3016 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18533,7 +18533,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "R21")
+					(reference "R24")
 					(unit 1)
 				)
 			)
@@ -18643,7 +18643,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "66e535ea-0287-4a5a-971b-67943a054794")
-		(property "Reference" "#PWR060"
+		(property "Reference" "#PWR097"
 			(at 138.43 254 0)
 			(hide yes)
 			(show_name no)
@@ -18721,7 +18721,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR060")
+					(reference "#PWR097")
 					(unit 1)
 				)
 			)
@@ -18738,7 +18738,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "66f2cf0a-9f1b-401f-97aa-070aa2caefbe")
-		(property "Reference" "#PWR0178"
+		(property "Reference" "#PWR010"
 			(at 207.01 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -18809,7 +18809,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR0178")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -18920,7 +18920,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6888b7c6-4251-4462-814d-7270353edf93")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR06"
 			(at 25.4 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -18998,7 +18998,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR08")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -19111,7 +19111,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6a72fada-93a1-4cba-9501-58e1ac505e1a")
-		(property "Reference" "#PWR0193"
+		(property "Reference" "#PWR064"
 			(at 318.77 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -19183,7 +19183,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR0193")
+					(reference "#PWR064")
 					(unit 1)
 				)
 			)
@@ -19200,7 +19200,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6b7c4d85-c3f6-4663-80fd-9fc6cb65e5b6")
-		(property "Reference" "#PWR052"
+		(property "Reference" "#PWR056"
 			(at 204.47 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -19277,7 +19277,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR052")
+					(reference "#PWR056")
 					(unit 1)
 				)
 			)
@@ -19388,7 +19388,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6be7b78d-e5eb-4fa9-9167-eb3312e873a1")
-		(property "Reference" "#PWR0189"
+		(property "Reference" "#PWR012"
 			(at 369.57 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -19459,7 +19459,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR0189")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -19477,7 +19477,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6e983a00-a735-4dc7-b350-3d453a97b442")
-		(property "Reference" "C23"
+		(property "Reference" "C43"
 			(at 83.566 135.128 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19591,7 +19591,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C23")
+					(reference "C43")
 					(unit 1)
 				)
 			)
@@ -19608,7 +19608,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6f8237e7-d3d4-469b-b616-a3437aabbedd")
-		(property "Reference" "#PWR0177"
+		(property "Reference" "#PWR085"
 			(at 259.08 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -19679,7 +19679,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR0177")
+					(reference "#PWR085")
 					(unit 1)
 				)
 			)
@@ -19697,7 +19697,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6fd8144d-93cb-4b96-8a8e-c990e4385ffc")
-		(property "Reference" "U17"
+		(property "Reference" "U3"
 			(at 222.25 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19836,7 +19836,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "U17")
+					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -19853,7 +19853,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "70537ef6-6eab-4a85-a388-ca7f30783639")
-		(property "Reference" "#PWR036"
+		(property "Reference" "#PWR054"
 			(at 125.73 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -19931,7 +19931,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR036")
+					(reference "#PWR054")
 					(unit 1)
 				)
 			)
@@ -19948,7 +19948,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "722c9529-e998-4402-b751-adbdc137a1b2")
-		(property "Reference" "#PWR0195"
+		(property "Reference" "#PWR079"
 			(at 318.77 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -20020,7 +20020,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR0195")
+					(reference "#PWR079")
 					(unit 1)
 				)
 			)
@@ -20037,7 +20037,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "72f29e43-eb83-4e9e-99b4-5234ff8742e3")
-		(property "Reference" "C11"
+		(property "Reference" "C10"
 			(at 283.21 43.18 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20118,7 +20118,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C11")
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -20135,7 +20135,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7394a540-98db-4226-853e-2fc63f3477e5")
-		(property "Reference" "#PWR0162"
+		(property "Reference" "#PWR069"
 			(at 187.96 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -20207,7 +20207,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR0162")
+					(reference "#PWR069")
 					(unit 1)
 				)
 			)
@@ -20224,7 +20224,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "73dacfb6-f0ff-4044-85e3-8922d699ae25")
-		(property "Reference" "#PWR051"
+		(property "Reference" "#PWR055"
 			(at 198.12 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -20301,7 +20301,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR051")
+					(reference "#PWR055")
 					(unit 1)
 				)
 			)
@@ -20319,7 +20319,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "73f10e96-47aa-4ba2-bdff-970791eba007")
-		(property "Reference" "C149"
+		(property "Reference" "C62"
 			(at 316.992 188.976 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20394,7 +20394,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C149")
+					(reference "C62")
 					(unit 1)
 				)
 			)
@@ -20411,7 +20411,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "74115230-0cd6-4154-9e0e-b6cd12e31f71")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR044"
 			(at 129.54 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -20489,7 +20489,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR029")
+					(reference "#PWR044")
 					(unit 1)
 				)
 			)
@@ -20506,7 +20506,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7539a9a4-04eb-4bef-b7c4-bf4b73b07ff0")
-		(property "Reference" "C206"
+		(property "Reference" "C26"
 			(at 292.1 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20603,7 +20603,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C206")
+					(reference "C26")
 					(unit 1)
 				)
 			)
@@ -20620,7 +20620,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "75d7b129-707b-48de-9642-d555b2083d72")
-		(property "Reference" "#PWR037"
+		(property "Reference" "#PWR057"
 			(at 125.73 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -20698,7 +20698,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR037")
+					(reference "#PWR057")
 					(unit 1)
 				)
 			)
@@ -20715,7 +20715,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "77304bae-2d4a-42f6-b896-9987ba52838b")
-		(property "Reference" "C14"
+		(property "Reference" "C25"
 			(at 52.705 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20829,7 +20829,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C14")
+					(reference "C25")
 					(unit 1)
 				)
 			)
@@ -20847,7 +20847,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "77ce7f09-6ada-4d85-b7bd-d1eb0ed95536")
-		(property "Reference" "C18"
+		(property "Reference" "C39"
 			(at 77.47 119.38 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20961,7 +20961,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C18")
+					(reference "C39")
 					(unit 1)
 				)
 			)
@@ -20979,7 +20979,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "78c8d41d-e836-48a5-a436-39687a7871df")
-		(property "Reference" "#PWR069"
+		(property "Reference" "#PWR0101"
 			(at 80.01 271.78 0)
 			(hide yes)
 			(show_name no)
@@ -21056,7 +21056,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR069")
+					(reference "#PWR0101")
 					(unit 1)
 				)
 			)
@@ -21073,7 +21073,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7b70dd45-1389-493c-bfdf-c4c23fa8dd50")
-		(property "Reference" "C6"
+		(property "Reference" "C19"
 			(at 322.58 38.1 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21148,7 +21148,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C6")
+					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -21295,7 +21295,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7ca62853-a021-4eac-94f4-5bde6a421c23")
-		(property "Reference" "R41"
+		(property "Reference" "R23"
 			(at 246.126 200.406 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21401,7 +21401,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "R41")
+					(reference "R23")
 					(unit 1)
 				)
 			)
@@ -21418,7 +21418,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7cba364b-c15b-45e4-b5c1-e6c1b354826f")
-		(property "Reference" "#PWR027"
+		(property "Reference" "#PWR040"
 			(at 33.02 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -21495,7 +21495,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR027")
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
@@ -21512,7 +21512,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7cd3be5a-78cb-4353-852e-a88abff65ee4")
-		(property "Reference" "#PWR049"
+		(property "Reference" "#PWR050"
 			(at 236.22 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -21589,7 +21589,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR049")
+					(reference "#PWR050")
 					(unit 1)
 				)
 			)
@@ -21606,7 +21606,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7dbf06f2-7667-4174-b60c-3d21818ba184")
-		(property "Reference" "#PWR0165"
+		(property "Reference" "#PWR075"
 			(at 204.47 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -21677,7 +21677,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR0165")
+					(reference "#PWR075")
 					(unit 1)
 				)
 			)
@@ -21694,7 +21694,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7e76561a-474e-47c1-9b9b-4fa0049c4eb2")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR037"
 			(at 130.81 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -21771,7 +21771,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR025")
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -21788,7 +21788,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7f81b283-6c5a-4067-8f2f-ef1e6db75809")
-		(property "Reference" "C22"
+		(property "Reference" "C42"
 			(at 102.87 128.524 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21891,7 +21891,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C22")
+					(reference "C42")
 					(unit 1)
 				)
 			)
@@ -21908,7 +21908,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "80aa99e3-6d12-4ad8-87a6-ecaa7d0ab52f")
-		(property "Reference" "R9"
+		(property "Reference" "R11"
 			(at 121.412 99.822 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22009,7 +22009,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "R9")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -22027,7 +22027,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "817c1a0d-da6c-43eb-90cf-71fcf77b2762")
-		(property "Reference" "#PWR070"
+		(property "Reference" "#PWR0102"
 			(at 101.6 271.78 0)
 			(hide yes)
 			(show_name no)
@@ -22104,7 +22104,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR070")
+					(reference "#PWR0102")
 					(unit 1)
 				)
 			)
@@ -22121,7 +22121,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "818d8ed5-dc76-4530-980b-906cbd493827")
-		(property "Reference" "#PWR0172"
+		(property "Reference" "#PWR091"
 			(at 198.12 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -22192,7 +22192,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR0172")
+					(reference "#PWR091")
 					(unit 1)
 				)
 			)
@@ -22209,7 +22209,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "829b1041-a1f3-4deb-aa37-5f29b954fe6e")
-		(property "Reference" "C135"
+		(property "Reference" "C15"
 			(at 377.19 36.83 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22284,7 +22284,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C135")
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -22302,7 +22302,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "837b39ac-39c3-468c-bf98-4ed595f19a52")
-		(property "Reference" "C115"
+		(property "Reference" "C52"
 			(at 192.278 160.274 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22377,7 +22377,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C115")
+					(reference "C52")
 					(unit 1)
 				)
 			)
@@ -22394,7 +22394,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "85c6e187-47f1-48b4-a85b-ff11bb6eb7b4")
-		(property "Reference" "#FLG04"
+		(property "Reference" "#FLG06"
 			(at 114.3 102.235 0)
 			(hide yes)
 			(show_name no)
@@ -22472,7 +22472,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#FLG04")
+					(reference "#FLG06")
 					(unit 1)
 				)
 			)
@@ -22647,7 +22647,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "88e00052-b132-48fa-a184-bc5d63b522f9")
-		(property "Reference" "U5"
+		(property "Reference" "U7"
 			(at 120.65 243.84 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22762,7 +22762,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "U5")
+					(reference "U7")
 					(unit 1)
 				)
 			)
@@ -22780,7 +22780,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8b3f5548-4782-41cb-9995-14bacc936388")
-		(property "Reference" "U3"
+		(property "Reference" "U5"
 			(at 70.485 173.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22898,7 +22898,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "U3")
+					(reference "U5")
 					(unit 1)
 				)
 			)
@@ -23044,7 +23044,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8ee4cf82-7742-40a0-af66-eea7ab7dfecd")
-		(property "Reference" "#PWR0173"
+		(property "Reference" "#PWR092"
 			(at 204.47 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -23115,7 +23115,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR0173")
+					(reference "#PWR092")
 					(unit 1)
 				)
 			)
@@ -23132,7 +23132,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "922e70c4-4607-4ebe-8958-3f03328409b1")
-		(property "Reference" "L3"
+		(property "Reference" "L2"
 			(at 250.19 139.446 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23238,7 +23238,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "L3")
+					(reference "L2")
 					(unit 1)
 				)
 			)
@@ -23255,7 +23255,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9377e335-8355-42c7-b85d-5dca3e3e2d33")
-		(property "Reference" "C210"
+		(property "Reference" "C57"
 			(at 292.1 189.23 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23352,7 +23352,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C210")
+					(reference "C57")
 					(unit 1)
 				)
 			)
@@ -23686,7 +23686,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "993b1cd8-1928-40f9-af54-d4871ace6d09")
-		(property "Reference" "R15"
+		(property "Reference" "R7"
 			(at 192.024 86.106 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23798,7 +23798,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "R15")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -23816,7 +23816,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9d387eec-4d7f-4708-9746-c4d7c6e47e4f")
-		(property "Reference" "R16"
+		(property "Reference" "R9"
 			(at 246.126 96.266 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23922,7 +23922,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "R16")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -24068,7 +24068,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9d51a0ea-e0e9-4128-9e62-2f0ba97d8687")
-		(property "Reference" "R11"
+		(property "Reference" "R13"
 			(at 76.2 106.68 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24180,7 +24180,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "R11")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -24197,7 +24197,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a0696b18-ac17-42da-8d7d-f0ddada26b4e")
-		(property "Reference" "#PWR063"
+		(property "Reference" "#PWR088"
 			(at 81.28 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -24274,7 +24274,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR063")
+					(reference "#PWR088")
 					(unit 1)
 				)
 			)
@@ -24291,7 +24291,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a19e9067-b52e-4d4b-a064-3885d331cb07")
-		(property "Reference" "#PWR0185"
+		(property "Reference" "#PWR024"
 			(at 264.16 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -24362,7 +24362,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR0185")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -24380,7 +24380,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a1d59fdb-ae19-4a7e-bbab-5a430b70adba")
-		(property "Reference" "C142"
+		(property "Reference" "C47"
 			(at 301.752 139.446 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24455,7 +24455,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C142")
+					(reference "C47")
 					(unit 1)
 				)
 			)
@@ -24473,7 +24473,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a26f07ec-f6fe-4ea4-8d49-fec6a7606b28")
-		(property "Reference" "C145"
+		(property "Reference" "C50"
 			(at 316.992 139.446 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24548,7 +24548,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C145")
+					(reference "C50")
 					(unit 1)
 				)
 			)
@@ -24565,7 +24565,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a35b01ba-d3ea-4b7c-ac95-5f9cb98b4143")
-		(property "Reference" "#PWR048"
+		(property "Reference" "#PWR068"
 			(at 101.6 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -24642,7 +24642,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR048")
+					(reference "#PWR068")
 					(unit 1)
 				)
 			)
@@ -24659,7 +24659,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a3a12576-b709-48b7-9556-550d995be914")
-		(property "Reference" "#PWR0190"
+		(property "Reference" "#PWR028"
 			(at 378.46 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -24730,7 +24730,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR0190")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -24747,7 +24747,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a5116ae0-33ae-4de3-9379-13aed07ffb07")
-		(property "Reference" "#PWR0194"
+		(property "Reference" "#PWR084"
 			(at 283.21 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -24818,7 +24818,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR0194")
+					(reference "#PWR084")
 					(unit 1)
 				)
 			)
@@ -24835,7 +24835,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a536b645-14c4-4b08-8d7f-d9637ce02194")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR020"
 			(at 30.48 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -24912,7 +24912,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR016")
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -24929,7 +24929,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a575220a-a83b-44dc-b26e-bfa21e02666f")
-		(property "Reference" "L2"
+		(property "Reference" "L3"
 			(at 87.122 186.182 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25041,7 +25041,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "L2")
+					(reference "L3")
 					(unit 1)
 				)
 			)
@@ -25059,7 +25059,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a5b38adc-90df-44b1-8057-05076462f89f")
-		(property "Reference" "#PWR066"
+		(property "Reference" "#PWR098"
 			(at 36.83 271.78 0)
 			(hide yes)
 			(show_name no)
@@ -25136,7 +25136,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR066")
+					(reference "#PWR098")
 					(unit 1)
 				)
 			)
@@ -25153,7 +25153,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a5c8a55a-8076-491d-afba-7ef59405ed90")
-		(property "Reference" "C134"
+		(property "Reference" "C14"
 			(at 361.95 36.83 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25228,7 +25228,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C134")
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -25245,7 +25245,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a5ce3c9a-fbb6-42d6-b7c0-1c4b64da5ff3")
-		(property "Reference" "C125"
+		(property "Reference" "C3"
 			(at 200.152 36.068 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25320,7 +25320,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C125")
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -25466,7 +25466,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a8cf8372-803a-4d18-b7d7-972d696cc783")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR041"
 			(at 44.45 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -25543,7 +25543,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR028")
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)
@@ -25561,7 +25561,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "aa432206-10b2-4ea6-b256-213c2deacf72")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR07"
 			(at 30.48 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -25644,7 +25644,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR09")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -25661,7 +25661,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ae346bfc-b0cb-4233-97e6-199b8c7dbed7")
-		(property "Reference" "C21"
+		(property "Reference" "C41"
 			(at 97.79 128.27 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25764,7 +25764,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C21")
+					(reference "C41")
 					(unit 1)
 				)
 			)
@@ -25781,7 +25781,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b081a4ee-7862-4244-8091-dc970ef9a347")
-		(property "Reference" "C36"
+		(property "Reference" "C56"
 			(at 83.82 181.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25895,7 +25895,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C36")
+					(reference "C56")
 					(unit 1)
 				)
 			)
@@ -25913,7 +25913,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b12bebb6-aec4-4a00-a2ee-5094b2551619")
-		(property "Reference" "#PWR067"
+		(property "Reference" "#PWR099"
 			(at 44.45 271.78 0)
 			(hide yes)
 			(show_name no)
@@ -25990,7 +25990,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR067")
+					(reference "#PWR099")
 					(unit 1)
 				)
 			)
@@ -26007,7 +26007,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b43e66c9-93e2-45df-b0d9-8e12c7bcb6d9")
-		(property "Reference" "C126"
+		(property "Reference" "C4"
 			(at 207.264 36.576 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26082,7 +26082,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C126")
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -26099,7 +26099,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b6acb5c7-ed0e-4af8-9a93-dff6e3113ba1")
-		(property "Reference" "#PWR0191"
+		(property "Reference" "#PWR013"
 			(at 400.05 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -26170,7 +26170,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR0191")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -26187,7 +26187,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b7c04d11-811a-464c-a6cc-59208aeb2002")
-		(property "Reference" "C17"
+		(property "Reference" "C38"
 			(at 52.705 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26301,7 +26301,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C17")
+					(reference "C38")
 					(unit 1)
 				)
 			)
@@ -26319,7 +26319,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b86693fb-e4d1-4a74-930f-cc1e26b5cfa5")
-		(property "Reference" "R40"
+		(property "Reference" "R21"
 			(at 192.024 190.246 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26425,7 +26425,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "R40")
+					(reference "R21")
 					(unit 1)
 				)
 			)
@@ -26442,7 +26442,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "baf17c2e-f587-498c-9baa-0ef30992ec7e")
-		(property "Reference" "#PWR046"
+		(property "Reference" "#PWR066"
 			(at 91.44 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -26519,7 +26519,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR046")
+					(reference "#PWR066")
 					(unit 1)
 				)
 			)
@@ -26536,7 +26536,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bcea8704-0fc9-4250-9672-93b47784ad97")
-		(property "Reference" "#FLG012"
+		(property "Reference" "#FLG09"
 			(at 200.66 189.865 0)
 			(hide yes)
 			(show_name no)
@@ -26608,7 +26608,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#FLG012")
+					(reference "#FLG09")
 					(unit 1)
 				)
 			)
@@ -26626,7 +26626,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "be109a91-00c2-4255-a587-3a1035295d88")
-		(property "Reference" "#PWR068"
+		(property "Reference" "#PWR0100"
 			(at 74.93 271.78 0)
 			(hide yes)
 			(show_name no)
@@ -26703,7 +26703,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR068")
+					(reference "#PWR0100")
 					(unit 1)
 				)
 			)
@@ -26720,7 +26720,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "be1fa886-645e-4888-849c-3a0257982702")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR047"
 			(at 50.8 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -26797,7 +26797,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR031")
+					(reference "#PWR047")
 					(unit 1)
 				)
 			)
@@ -26815,7 +26815,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "be43faa9-5a67-4ec5-8890-0baf7e2a812d")
-		(property "Reference" "R17"
+		(property "Reference" "R16"
 			(at 378.46 114.3 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26938,7 +26938,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "R17")
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -26955,7 +26955,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "be8143b2-3207-4c62-b747-8e2a7100c293")
-		(property "Reference" "#PWR056"
+		(property "Reference" "#PWR080"
 			(at 116.84 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -27032,7 +27032,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR056")
+					(reference "#PWR080")
 					(unit 1)
 				)
 			)
@@ -27050,7 +27050,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bf05d09f-ef8d-41bf-8628-408856b4b3fd")
-		(property "Reference" "C148"
+		(property "Reference" "C61"
 			(at 311.912 188.976 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27125,7 +27125,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C148")
+					(reference "C61")
 					(unit 1)
 				)
 			)
@@ -27143,7 +27143,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c06436f2-7b4c-4674-8ec5-cd499251ebb6")
-		(property "Reference" "#PWR071"
+		(property "Reference" "#PWR0103"
 			(at 132.08 271.78 0)
 			(hide yes)
 			(show_name no)
@@ -27220,7 +27220,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR071")
+					(reference "#PWR0103")
 					(unit 1)
 				)
 			)
@@ -27237,7 +27237,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c151dad7-6a2f-4005-9d6e-7a5d8a8b861c")
-		(property "Reference" "C42"
+		(property "Reference" "C72"
 			(at 139.7 257.175 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27351,7 +27351,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C42")
+					(reference "C72")
 					(unit 1)
 				)
 			)
@@ -27368,7 +27368,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c19a8ad5-0d17-4ff3-ba00-c494fb376582")
-		(property "Reference" "#PWR0179"
+		(property "Reference" "#PWR032"
 			(at 207.01 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -27439,7 +27439,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR0179")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -27456,7 +27456,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c19f8aa4-93aa-416a-9f83-a2593906fbeb")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR030"
 			(at 316.23 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -27533,7 +27533,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR022")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -27550,7 +27550,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c1dfe011-a459-4130-93ff-ec1f3c5a9a21")
-		(property "Reference" "C38"
+		(property "Reference" "C64"
 			(at 109.601 198.2216 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27664,7 +27664,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C38")
+					(reference "C64")
 					(unit 1)
 				)
 			)
@@ -27681,7 +27681,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c36b2667-97cc-4a4b-8fbe-85b1d9f4c0a7")
-		(property "Reference" "R18"
+		(property "Reference" "R17"
 			(at 388.62 114.3 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27804,7 +27804,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "R18")
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -27821,7 +27821,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c6de3034-4f9c-4f92-b4b7-0f1606062293")
-		(property "Reference" "R7"
+		(property "Reference" "R8"
 			(at 151.13 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27935,7 +27935,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "R7")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -27952,7 +27952,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c8276c5e-b94c-4a35-939e-78464f7b515e")
-		(property "Reference" "#PWR0188"
+		(property "Reference" "#PWR027"
 			(at 347.98 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -28023,7 +28023,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR0188")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -28040,7 +28040,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cab3391b-15e7-4164-a024-d86733c3c5b7")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR08"
 			(at 25.4 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -28118,7 +28118,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR010")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -28135,7 +28135,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cc38e022-1617-4f50-b1e2-341e0daa73bc")
-		(property "Reference" "C8"
+		(property "Reference" "C1"
 			(at 184.912 36.068 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28210,7 +28210,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C8")
+					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -28227,7 +28227,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cd84aec9-fd65-4919-a660-77f379884542")
-		(property "Reference" "C121"
+		(property "Reference" "C67"
 			(at 208.28 204.4699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28335,7 +28335,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C121")
+					(reference "C67")
 					(unit 1)
 				)
 			)
@@ -28353,7 +28353,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cda99b91-b837-459c-aed7-3dfe5bec3ef7")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR05"
 			(at 25.4 20.32 0)
 			(hide yes)
 			(show_name no)
@@ -28431,7 +28431,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR07")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -28448,7 +28448,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cdeab427-fe93-4792-812e-27edfe2c8b5d")
-		(property "Reference" "C5"
+		(property "Reference" "C18"
 			(at 314.96 38.1 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28529,7 +28529,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C5")
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -28546,7 +28546,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d05ec1ab-2c17-4f9d-805f-08fbb1419cab")
-		(property "Reference" "C128"
+		(property "Reference" "C6"
 			(at 222.504 36.576 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28621,7 +28621,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C128")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -28638,7 +28638,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d1a2f260-b01f-4ee3-a171-2cf1748e98a6")
-		(property "Reference" "#PWR0176"
+		(property "Reference" "#PWR093"
 			(at 243.84 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -28710,7 +28710,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR0176")
+					(reference "#PWR093")
 					(unit 1)
 				)
 			)
@@ -28728,7 +28728,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d46b851c-1674-44dd-9ceb-17b06cae5ccf")
-		(property "Reference" "C117"
+		(property "Reference" "C44"
 			(at 245.11 133.35 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28803,7 +28803,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C117")
+					(reference "C44")
 					(unit 1)
 				)
 			)
@@ -28820,7 +28820,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d4b353d3-74df-4f8a-9e91-08a6925e50ec")
-		(property "Reference" "C208"
+		(property "Reference" "C45"
 			(at 292.1 139.7 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28917,7 +28917,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C208")
+					(reference "C45")
 					(unit 1)
 				)
 			)
@@ -28934,7 +28934,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d541ba32-ff22-4efc-8049-c1c0bac942d8")
-		(property "Reference" "#PWR065"
+		(property "Reference" "#PWR090"
 			(at 106.68 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -29011,7 +29011,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR065")
+					(reference "#PWR090")
 					(unit 1)
 				)
 			)
@@ -29122,7 +29122,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d5748424-5560-43f7-91ae-1b50ad7856c7")
-		(property "Reference" "C41"
+		(property "Reference" "C71"
 			(at 81.28 257.175 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29236,7 +29236,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C41")
+					(reference "C71")
 					(unit 1)
 				)
 			)
@@ -29253,7 +29253,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d6320daf-0390-4428-955a-14ce27c9884e")
-		(property "Reference" "C133"
+		(property "Reference" "C13"
 			(at 354.33 36.83 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29328,7 +29328,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C133")
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -29346,7 +29346,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d80ddfea-542b-4398-8b7c-06d323a811a7")
-		(property "Reference" "C35"
+		(property "Reference" "C36"
 			(at 247.65 109.22 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29427,7 +29427,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C35")
+					(reference "C36")
 					(unit 1)
 				)
 			)
@@ -29538,7 +29538,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "daaefb0f-51cf-4ef5-9bea-8e07fe2a5dfe")
-		(property "Reference" "R13"
+		(property "Reference" "R15"
 			(at 81.28 111.76 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29650,7 +29650,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "R13")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -29667,7 +29667,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "db0bea33-cf89-494a-bd4f-afd3ab820729")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR09"
 			(at 191.77 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -29738,7 +29738,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR011")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -29755,7 +29755,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dcdd9733-7691-4953-b282-297e764968d8")
-		(property "Reference" "#PWR042"
+		(property "Reference" "#PWR043"
 			(at 187.96 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -29833,7 +29833,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR042")
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)
@@ -29850,7 +29850,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "def290b1-5dcf-4d3a-a851-9c31225cd9c3")
-		(property "Reference" "C132"
+		(property "Reference" "C12"
 			(at 346.71 36.83 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29925,7 +29925,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C132")
+					(reference "C12")
 					(unit 1)
 				)
 			)
@@ -29942,7 +29942,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e0a6dcc7-1238-45d1-bba6-2b8e02c6d18a")
-		(property "Reference" "#PWR040"
+		(property "Reference" "#PWR042"
 			(at 384.81 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -30020,7 +30020,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR040")
+					(reference "#PWR042")
 					(unit 1)
 				)
 			)
@@ -30037,7 +30037,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e357221f-48e0-4c78-929b-01f9a29a096b")
-		(property "Reference" "#PWR0192"
+		(property "Reference" "#PWR072"
 			(at 283.21 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -30108,7 +30108,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR0192")
+					(reference "#PWR072")
 					(unit 1)
 				)
 			)
@@ -30125,7 +30125,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e4e55bcf-b95b-49c9-ab9e-90f00f357a23")
-		(property "Reference" "#PWR0175"
+		(property "Reference" "#PWR083"
 			(at 236.22 207.01 0)
 			(hide yes)
 			(show_name no)
@@ -30196,7 +30196,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR0175")
+					(reference "#PWR083")
 					(unit 1)
 				)
 			)
@@ -30213,7 +30213,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e5082b22-02a3-4334-b261-7bf6db4e8db9")
-		(property "Reference" "#FLG06"
+		(property "Reference" "#FLG04"
 			(at 200.66 85.725 0)
 			(hide yes)
 			(show_name no)
@@ -30291,7 +30291,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#FLG06")
+					(reference "#FLG04")
 					(unit 1)
 				)
 			)
@@ -30308,7 +30308,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e542fb23-0c02-4f85-8965-f9b544c61086")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR031"
 			(at 191.77 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -30379,7 +30379,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR024")
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -30397,7 +30397,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e60384d3-ed2e-44ba-bbfd-8000ce35b436")
-		(property "Reference" "R10"
+		(property "Reference" "R12"
 			(at 45.72 110.49 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30509,7 +30509,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "R10")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -30526,7 +30526,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e634cc00-7690-41a2-b404-ac78f4765f66")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR022"
 			(at 246.38 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -30603,7 +30603,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR021")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -30621,7 +30621,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e6922549-559a-434b-8930-02bf5777c3a9")
-		(property "Reference" "#PWR044"
+		(property "Reference" "#PWR045"
 			(at 201.93 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -30693,7 +30693,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR044")
+					(reference "#PWR045")
 					(unit 1)
 				)
 			)
@@ -30711,7 +30711,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e960de74-58c3-4f18-ab52-84ae5c4dee12")
-		(property "Reference" "C4"
+		(property "Reference" "C21"
 			(at 64.77 50.8 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30825,7 +30825,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C4")
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -30842,7 +30842,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ea15b023-5983-427b-81ed-6ad1899190f8")
-		(property "Reference" "#PWR0166"
+		(property "Reference" "#PWR062"
 			(at 207.01 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -30913,7 +30913,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR0166")
+					(reference "#PWR062")
 					(unit 1)
 				)
 			)
@@ -30930,7 +30930,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "eabedb1f-9c07-49af-9df0-a9f0de2aaa6f")
-		(property "Reference" "#PWR0182"
+		(property "Reference" "#PWR015"
 			(at 255.27 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -31001,7 +31001,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR0182")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -31019,7 +31019,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ebc253c2-1441-4b4e-bc47-47c12f5869e4")
-		(property "Reference" "#PWR041"
+		(property "Reference" "#PWR061"
 			(at 68.58 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -31091,7 +31091,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR041")
+					(reference "#PWR061")
 					(unit 1)
 				)
 			)
@@ -31108,7 +31108,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ed0170d7-5fa4-4713-ab9b-46f3fb7b1c9d")
-		(property "Reference" "C207"
+		(property "Reference" "C27"
 			(at 297.18 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31205,7 +31205,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C207")
+					(reference "C27")
 					(unit 1)
 				)
 			)
@@ -31222,7 +31222,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ed43a60c-8995-402e-a360-fdcdb085166b")
-		(property "Reference" "#PWR053"
+		(property "Reference" "#PWR058"
 			(at 287.02 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -31299,7 +31299,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR053")
+					(reference "#PWR058")
 					(unit 1)
 				)
 			)
@@ -31317,7 +31317,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "effd05a9-49dc-4bdb-98d4-69439d01a7a1")
-		(property "Reference" "C123"
+		(property "Reference" "C68"
 			(at 247.65 213.36 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31392,7 +31392,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C123")
+					(reference "C68")
 					(unit 1)
 				)
 			)
@@ -31410,7 +31410,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f226df43-fda1-4162-9000-5e3477382191")
-		(property "Reference" "R39"
+		(property "Reference" "R20"
 			(at 246.126 149.606 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31516,7 +31516,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "R39")
+					(reference "R20")
 					(unit 1)
 				)
 			)
@@ -31534,7 +31534,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f3ac5452-2af3-4ce0-bd77-4782595cfc86")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR04"
 			(at 25.4 17.78 0)
 			(hide yes)
 			(show_name no)
@@ -31612,7 +31612,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR06")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -31629,7 +31629,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f3e5acb4-5447-4457-ab04-93e609bff707")
-		(property "Reference" "#PWR0164"
+		(property "Reference" "#PWR074"
 			(at 198.12 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -31700,7 +31700,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR0164")
+					(reference "#PWR074")
 					(unit 1)
 				)
 			)
@@ -31717,7 +31717,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f442ae5b-2782-4666-ace9-07dd1a21fadd")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR017"
 			(at 284.48 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -31794,7 +31794,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR015")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -31811,7 +31811,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f742cca9-9f38-4ae1-9b0a-09296c62d618")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR019"
 			(at 337.82 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -31888,7 +31888,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR012")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -31905,7 +31905,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f7cfbab8-1d17-4798-81ad-5090c2aeffe7")
-		(property "Reference" "#PWR059"
+		(property "Reference" "#PWR096"
 			(at 101.6 254 0)
 			(hide yes)
 			(show_name no)
@@ -31982,7 +31982,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR059")
+					(reference "#PWR096")
 					(unit 1)
 				)
 			)
@@ -32000,7 +32000,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f89a40d5-389a-43c6-9092-e2d8c56daf06")
-		(property "Reference" "#PWR0171"
+		(property "Reference" "#PWR082"
 			(at 201.93 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -32072,7 +32072,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR0171")
+					(reference "#PWR082")
 					(unit 1)
 				)
 			)
@@ -32090,7 +32090,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f9790200-46c7-4439-96af-c31af3247f8f")
-		(property "Reference" "C16"
+		(property "Reference" "C37"
 			(at 64.516 109.22 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32204,7 +32204,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C16")
+					(reference "C37")
 					(unit 1)
 				)
 			)
@@ -32222,7 +32222,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f9fde454-b112-454f-ad0b-136fcd19ef82")
-		(property "Reference" "C118"
+		(property "Reference" "C54"
 			(at 247.65 162.56 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32297,7 +32297,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C118")
+					(reference "C54")
 					(unit 1)
 				)
 			)
@@ -32314,7 +32314,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fb7ce3e4-2773-41d3-a2ac-6c6ef78ef41d")
-		(property "Reference" "C211"
+		(property "Reference" "C58"
 			(at 297.18 189.23 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32411,7 +32411,7 @@
 		(instances
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C211")
+					(reference "C58")
 					(unit 1)
 				)
 			)
@@ -32534,7 +32534,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fd836180-a24e-47a8-bb27-9f5baf3a1b5e")
-		(property "Reference" "#PWR050"
+		(property "Reference" "#PWR053"
 			(at 259.08 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -32611,7 +32611,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "#PWR050")
+					(reference "#PWR053")
 					(unit 1)
 				)
 			)
@@ -32629,7 +32629,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ff70e7c0-347e-429a-8661-a76415096ee6")
-		(property "Reference" "C13"
+		(property "Reference" "C24"
 			(at 146.05 92.71 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32743,7 +32743,7 @@
 			)
 			(project "BitRex_BM1370_4"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/8ec0a9c6-2b78-44ef-a83d-9047d2828409"
-					(reference "C13")
+					(reference "C24")
 					(unit 1)
 				)
 			)
