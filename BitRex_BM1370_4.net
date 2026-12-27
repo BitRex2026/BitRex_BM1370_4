@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "E:\\NERD\\002-Proj\\001-BitRex\\008-BitRex_BM1370_4\\BitRex_BM1370_4.kicad_sch")
-		(date "2026-12-27T22:10:50")
+		(date "2026-12-27T22:42:29")
 		(tool "Eeschema 10.0.3")
 		(sheet
 			(number "1")
@@ -5264,78 +5264,6 @@
 		)
 		(comp
 			(ref "JP1")
-			(value "PWR_EN")
-			(footprint "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm")
-			(description "Solder Jumper, 2-pole,after test should be close")
-			(fields
-				(field
-					(name "Distributor") "-")
-				(field
-					(name "Protoflow_Source") "kicad")
-				(field
-					(name "Footprint") "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Solder Jumper, 2-pole,after test should be close")
-			)
-			(libsource
-				(lib "Jumper")
-				(part "SolderJumper_2_Open")
-				(description "Solder Jumper, 2-pole, open")
-			)
-			(property
-				(name "Distributor")
-				(value "-")
-			)
-			(property
-				(name "Protoflow_Source")
-				(value "kicad")
-			)
-			(property
-				(name "Sheetname")
-				(value "Power")
-			)
-			(property
-				(name "Sheetfile")
-				(value "power.kicad_sch")
-			)
-			(property
-				(name "exclude_from_bom")
-			)
-			(property
-				(name "dnp")
-			)
-			(property
-				(name "ki_keywords")
-				(value "solder jumper SPST")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "SolderJumper*Open*")
-			)
-			(sheetpath
-				(names "/Power/")
-				(tstamps "/8ec0a9c6-2b78-44ef-a83d-9047d2828409/")
-			)
-			(tstamps "24bfeb58-4cdf-470c-a708-7d712cd31970")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "JP2")
 			(value "SolderJumper_2_Open")
 			(footprint "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm")
 			(description "Solder Jumper, 2-pole,after test close")
@@ -5392,6 +5320,78 @@
 				(tstamps "/8ec0a9c6-2b78-44ef-a83d-9047d2828409/")
 			)
 			(tstamps "02a2ade7-c58b-4047-b39e-cd9c02087066")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "JP2")
+			(value "PWR_EN")
+			(footprint "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm")
+			(description "Solder Jumper, 2-pole,after test should be close")
+			(fields
+				(field
+					(name "Distributor") "-")
+				(field
+					(name "Protoflow_Source") "kicad")
+				(field
+					(name "Footprint") "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Solder Jumper, 2-pole,after test should be close")
+			)
+			(libsource
+				(lib "Jumper")
+				(part "SolderJumper_2_Open")
+				(description "Solder Jumper, 2-pole, open")
+			)
+			(property
+				(name "Distributor")
+				(value "-")
+			)
+			(property
+				(name "Protoflow_Source")
+				(value "kicad")
+			)
+			(property
+				(name "Sheetname")
+				(value "Power")
+			)
+			(property
+				(name "Sheetfile")
+				(value "power.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "dnp")
+			)
+			(property
+				(name "ki_keywords")
+				(value "solder jumper SPST")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "SolderJumper*Open*")
+			)
+			(sheetpath
+				(names "/Power/")
+				(tstamps "/8ec0a9c6-2b78-44ef-a83d-9047d2828409/")
+			)
+			(tstamps "24bfeb58-4cdf-470c-a708-7d712cd31970")
 			(units
 				(unit
 					(name "A")
@@ -17903,7 +17903,7 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "JP2")
+				(ref "JP1")
 				(pin "2")
 				(pinfunction "B_2")
 				(pintype "passive")
@@ -18383,7 +18383,7 @@
 			(name "/Power/PWR_EN")
 			(class "Default")
 			(node
-				(ref "JP1")
+				(ref "JP2")
 				(pin "2")
 				(pinfunction "B_2")
 				(pintype "passive")
@@ -19838,39 +19838,12 @@
 			(name "Net-(JP1-A)")
 			(class "Default")
 			(node
-				(ref "C24")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "JP1")
-				(pin "1")
-				(pinfunction "A_1")
-				(pintype "passive")
-			)
-			(node
-				(ref "R8")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "U1")
-				(pin "23")
-				(pinfunction "ENABLE_23")
-				(pintype "input")
-			)
-		)
-		(net
-			(code "43")
-			(name "Net-(JP2-A)")
-			(class "Default")
-			(node
 				(ref "C64")
 				(pin "1")
 				(pintype "passive")
 			)
 			(node
-				(ref "JP2")
+				(ref "JP1")
 				(pin "1")
 				(pinfunction "A_1")
 				(pintype "passive")
@@ -19891,6 +19864,33 @@
 				(pin "1")
 				(pinfunction "1_1")
 				(pintype "passive")
+			)
+		)
+		(net
+			(code "43")
+			(name "Net-(JP2-A)")
+			(class "Default")
+			(node
+				(ref "C24")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "JP2")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R8")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "23")
+				(pinfunction "ENABLE_23")
+				(pintype "input")
 			)
 		)
 		(net
