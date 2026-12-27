@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "E:\\NERD\\002-Proj\\001-BitRex\\008-BitRex_BM1370_4\\BitRex_BM1370_4.kicad_sch")
-		(date "2026-12-26T21:37:28")
+		(date "2026-12-27T22:10:50")
 		(tool "Eeschema 10.0.3")
 		(sheet
 			(number "1")
@@ -5516,60 +5516,6 @@
 		)
 		(comp
 			(ref "L3")
-			(value "220nH")
-			(footprint "My_Library:IFLR-4031GC-01-8x10")
-			(description "Inductor")
-			(fields
-				(field
-					(name "Footprint") "My_Library:IFLR-4031GC-01-8x10")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Inductor")
-			)
-			(libsource
-				(lib "")
-				(part "L_1")
-				(description "Inductor")
-			)
-			(property
-				(name "Sheetname")
-				(value "Power")
-			)
-			(property
-				(name "Sheetfile")
-				(value "power.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "inductor choke coil reactor magnetic")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Choke_* *Coil* Inductor_* L_* IFLR-*")
-			)
-			(sheetpath
-				(names "/Power/")
-				(tstamps "/8ec0a9c6-2b78-44ef-a83d-9047d2828409/")
-			)
-			(tstamps "8c23da96-0d89-4b94-9e5f-7de222a47f8d")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "L4")
 			(value "4.7µH/2.3A/2.7A")
 			(footprint "My_Library:L_Taiyo-Yuden_NR-50xx")
 			(description "FIXED IND 4.7UH 2.3A 55.9MOHM SM")
@@ -5632,6 +5578,60 @@
 				(tstamps "/8ec0a9c6-2b78-44ef-a83d-9047d2828409/")
 			)
 			(tstamps "a575220a-a83b-44dc-b26e-bfa21e02666f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "L4")
+			(value "220nH")
+			(footprint "My_Library:IFLR-4031GC-01-8x10")
+			(description "Inductor")
+			(fields
+				(field
+					(name "Footprint") "My_Library:IFLR-4031GC-01-8x10")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Inductor")
+			)
+			(libsource
+				(lib "")
+				(part "L_1")
+				(description "Inductor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Power")
+			)
+			(property
+				(name "Sheetfile")
+				(value "power.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "inductor choke coil reactor magnetic")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Choke_* *Coil* Inductor_* L_* IFLR-*")
+			)
+			(sheetpath
+				(names "/Power/")
+				(tstamps "/8ec0a9c6-2b78-44ef-a83d-9047d2828409/")
+			)
+			(tstamps "8c23da96-0d89-4b94-9e5f-7de222a47f8d")
 			(units
 				(unit
 					(name "A")
@@ -13831,10 +13831,10 @@
 		(comp
 			(ref "U9")
 			(value "BM1370_mode1")
+			(footprint "My_Library:BM1370")
 			(fields
 				(field
-					(name "Footprint")
-				)
+					(name "Footprint") "My_Library:BM1370")
 				(field
 					(name "Datasheet")
 				)
@@ -13967,10 +13967,10 @@
 		(comp
 			(ref "U10")
 			(value "BM1370_mode1")
+			(footprint "My_Library:BM1370")
 			(fields
 				(field
-					(name "Footprint")
-				)
+					(name "Footprint") "My_Library:BM1370")
 				(field
 					(name "Datasheet")
 				)
@@ -14103,10 +14103,10 @@
 		(comp
 			(ref "U11")
 			(value "BM1370_mode1")
+			(footprint "My_Library:BM1370")
 			(fields
 				(field
-					(name "Footprint")
-				)
+					(name "Footprint") "My_Library:BM1370")
 				(field
 					(name "Datasheet")
 				)
@@ -14239,10 +14239,10 @@
 		(comp
 			(ref "U12")
 			(value "BM1370_mode1")
+			(footprint "My_Library:BM1370")
 			(fields
 				(field
-					(name "Footprint")
-				)
+					(name "Footprint") "My_Library:BM1370")
 				(field
 					(name "Datasheet")
 				)
@@ -18553,6 +18553,28 @@
 		)
 		(net
 			(code "25")
+			(name "/Power/V3R3")
+			(class "Default")
+			(node
+				(ref "C40")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "14")
+				(pinfunction "V3R3_14")
+				(pintype "power_out")
+			)
+			(node
+				(ref "U1")
+				(pin "6")
+				(pinfunction "CSP4_6")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "26")
 			(name "/Power/VR_RDY")
 			(class "Default")
 			(node
@@ -18574,7 +18596,7 @@
 			)
 		)
 		(net
-			(code "26")
+			(code "27")
 			(name "/Power/VSENSE+")
 			(class "Default")
 			(node
@@ -18589,7 +18611,7 @@
 			)
 		)
 		(net
-			(code "27")
+			(code "28")
 			(name "/Power/VSENSE-")
 			(class "Default")
 			(node
@@ -18604,7 +18626,7 @@
 			)
 		)
 		(net
-			(code "28")
+			(code "29")
 			(name "/Power/{slash}RESET")
 			(class "Default")
 			(node
@@ -18620,7 +18642,7 @@
 			)
 		)
 		(net
-			(code "29")
+			(code "30")
 			(name "/T-Display-S3/SCL")
 			(class "Default")
 			(node
@@ -18660,7 +18682,7 @@
 			)
 		)
 		(net
-			(code "30")
+			(code "31")
 			(name "/T-Display-S3/SDA")
 			(class "Default")
 			(node
@@ -18700,7 +18722,7 @@
 			)
 		)
 		(net
-			(code "31")
+			(code "32")
 			(name "/T-Display-S3/TACHO1")
 			(class "Default")
 			(node
@@ -18722,7 +18744,7 @@
 			)
 		)
 		(net
-			(code "32")
+			(code "33")
 			(name "/T-Display-S3/TACHO2")
 			(class "Default")
 			(node
@@ -18744,7 +18766,7 @@
 			)
 		)
 		(net
-			(code "33")
+			(code "34")
 			(name "GND")
 			(class "Default")
 			(node
@@ -19691,7 +19713,7 @@
 			)
 		)
 		(net
-			(code "34")
+			(code "35")
 			(name "Net-(C36-Pad1)")
 			(class "Default")
 			(node
@@ -19706,7 +19728,7 @@
 			)
 		)
 		(net
-			(code "35")
+			(code "36")
 			(name "Net-(C39-Pad1)")
 			(class "Default")
 			(node
@@ -19721,7 +19743,7 @@
 			)
 		)
 		(net
-			(code "36")
+			(code "37")
 			(name "Net-(C54-Pad1)")
 			(class "Default")
 			(node
@@ -19736,7 +19758,7 @@
 			)
 		)
 		(net
-			(code "37")
+			(code "38")
 			(name "Net-(C68-Pad1)")
 			(class "Default")
 			(node
@@ -19751,7 +19773,7 @@
 			)
 		)
 		(net
-			(code "38")
+			(code "39")
 			(name "Net-(D2-K)")
 			(class "Default")
 			(node
@@ -19766,7 +19788,7 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "L4")
+				(ref "L3")
 				(pin "1")
 				(pinfunction "1_1")
 				(pintype "passive")
@@ -19779,7 +19801,7 @@
 			)
 		)
 		(net
-			(code "39")
+			(code "40")
 			(name "Net-(D3-K)")
 			(class "Default")
 			(node
@@ -19796,7 +19818,7 @@
 			)
 		)
 		(net
-			(code "40")
+			(code "41")
 			(name "Net-(J1-Pin_2)")
 			(class "Default")
 			(node
@@ -19812,7 +19834,7 @@
 			)
 		)
 		(net
-			(code "41")
+			(code "42")
 			(name "Net-(JP1-A)")
 			(class "Default")
 			(node
@@ -19839,7 +19861,7 @@
 			)
 		)
 		(net
-			(code "42")
+			(code "43")
 			(name "Net-(JP2-A)")
 			(class "Default")
 			(node
@@ -19854,7 +19876,7 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "L4")
+				(ref "L3")
 				(pin "2")
 				(pinfunction "2_2")
 				(pintype "passive")
@@ -19872,7 +19894,7 @@
 			)
 		)
 		(net
-			(code "43")
+			(code "44")
 			(name "Net-(M1-PWM)")
 			(class "Default")
 			(node
@@ -19889,7 +19911,7 @@
 			)
 		)
 		(net
-			(code "44")
+			(code "45")
 			(name "Net-(M2-PWM)")
 			(class "Default")
 			(node
@@ -19906,7 +19928,7 @@
 			)
 		)
 		(net
-			(code "45")
+			(code "46")
 			(name "Net-(U1-ADDR_TRISE)")
 			(class "Default")
 			(node
@@ -19927,7 +19949,7 @@
 			)
 		)
 		(net
-			(code "46")
+			(code "47")
 			(name "Net-(U1-COMP)")
 			(class "Default")
 			(node
@@ -19948,7 +19970,7 @@
 			)
 		)
 		(net
-			(code "47")
+			(code "48")
 			(name "Net-(U1-IMON)")
 			(class "Default")
 			(node
@@ -19969,7 +19991,7 @@
 			)
 		)
 		(net
-			(code "48")
+			(code "49")
 			(name "Net-(U1-ISUM)")
 			(class "Default")
 			(node
@@ -19982,22 +20004,6 @@
 				(pin "12")
 				(pinfunction "ISUM_12")
 				(pintype "passive")
-			)
-		)
-		(net
-			(code "49")
-			(name "Net-(U1-V3R3)")
-			(class "Default")
-			(node
-				(ref "C40")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "U1")
-				(pin "14")
-				(pinfunction "V3R3_14")
-				(pintype "power_out")
 			)
 		)
 		(net
@@ -20320,7 +20326,7 @@
 			(name "Net-(U4-VSW)")
 			(class "Default")
 			(node
-				(ref "L3")
+				(ref "L4")
 				(pin "1")
 				(pinfunction "1_1")
 				(pintype "passive")
@@ -21489,7 +21495,7 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "L3")
+				(ref "L4")
 				(pin "2")
 				(pinfunction "2_2")
 				(pintype "passive")
@@ -21526,17 +21532,6 @@
 		)
 		(net
 			(code "115")
-			(name "unconnected-(U1-CSP4-Pad6)")
-			(class "Default")
-			(node
-				(ref "U1")
-				(pin "6")
-				(pinfunction "CSP4_6")
-				(pintype "input+no_connect")
-			)
-		)
-		(net
-			(code "116")
 			(name "unconnected-(U1-F-IMAX-Pad32)")
 			(class "Default")
 			(node
@@ -21547,7 +21542,7 @@
 			)
 		)
 		(net
-			(code "117")
+			(code "116")
 			(name "unconnected-(U1-NC-Pad7)")
 			(class "Default")
 			(node
@@ -21558,7 +21553,7 @@
 			)
 		)
 		(net
-			(code "118")
+			(code "117")
 			(name "unconnected-(U1-NC-Pad8)")
 			(class "Default")
 			(node
@@ -21569,7 +21564,7 @@
 			)
 		)
 		(net
-			(code "119")
+			(code "118")
 			(name "unconnected-(U1-NC-Pad33)")
 			(class "Default")
 			(node
@@ -21580,7 +21575,7 @@
 			)
 		)
 		(net
-			(code "120")
+			(code "119")
 			(name "unconnected-(U1-NC-Pad34)")
 			(class "Default")
 			(node
@@ -21591,7 +21586,7 @@
 			)
 		)
 		(net
-			(code "121")
+			(code "120")
 			(name "unconnected-(U1-O-USR-Pad30)")
 			(class "Default")
 			(node
@@ -21602,7 +21597,7 @@
 			)
 		)
 		(net
-			(code "122")
+			(code "121")
 			(name "unconnected-(U1-OCL-R-Pad1)")
 			(class "Default")
 			(node
@@ -21613,7 +21608,7 @@
 			)
 		)
 		(net
-			(code "123")
+			(code "122")
 			(name "unconnected-(U1-PWM4-Pad35)")
 			(class "Default")
 			(node
@@ -21624,7 +21619,7 @@
 			)
 		)
 		(net
-			(code "124")
+			(code "123")
 			(name "unconnected-(U1-SLEW-MODE-Pad29)")
 			(class "Default")
 			(node
@@ -21635,7 +21630,7 @@
 			)
 		)
 		(net
-			(code "125")
+			(code "124")
 			(name "unconnected-(U1-VBOOT-Pad31)")
 			(class "Default")
 			(node
@@ -21646,7 +21641,7 @@
 			)
 		)
 		(net
-			(code "126")
+			(code "125")
 			(name "unconnected-(U1-{slash}PMB_ALERT-Pad25)")
 			(class "Default")
 			(node
@@ -21657,7 +21652,7 @@
 			)
 		)
 		(net
-			(code "127")
+			(code "126")
 			(name "unconnected-(U1-{slash}VR_FAULT-Pad27)")
 			(class "Default")
 			(node
@@ -21668,7 +21663,7 @@
 			)
 		)
 		(net
-			(code "128")
+			(code "127")
 			(name "unconnected-(U1-{slash}VR_HOT-Pad19)")
 			(class "Default")
 			(node
@@ -21679,7 +21674,7 @@
 			)
 		)
 		(net
-			(code "129")
+			(code "128")
 			(name "unconnected-(U6-PG-Pad4)")
 			(class "Default")
 			(node
@@ -21690,7 +21685,7 @@
 			)
 		)
 		(net
-			(code "130")
+			(code "129")
 			(name "unconnected-(U7-PG-Pad4)")
 			(class "Default")
 			(node
@@ -21701,7 +21696,7 @@
 			)
 		)
 		(net
-			(code "131")
+			(code "130")
 			(name "unconnected-(U8-B3Y-Pad11)")
 			(class "Default")
 			(node
@@ -21712,7 +21707,7 @@
 			)
 		)
 		(net
-			(code "132")
+			(code "131")
 			(name "unconnected-(U8-NC-Pad6)")
 			(class "Default")
 			(node
@@ -21723,7 +21718,7 @@
 			)
 		)
 		(net
-			(code "133")
+			(code "132")
 			(name "unconnected-(U8-NC-Pad9)")
 			(class "Default")
 			(node
@@ -21734,7 +21729,7 @@
 			)
 		)
 		(net
-			(code "134")
+			(code "133")
 			(name "unconnected-(U9-INV_CLKO-Pad12)")
 			(class "Default")
 			(node
@@ -21745,7 +21740,7 @@
 			)
 		)
 		(net
-			(code "135")
+			(code "134")
 			(name "unconnected-(U9-PIN_MODE-Pad19)")
 			(class "Default")
 			(node
@@ -21756,7 +21751,7 @@
 			)
 		)
 		(net
-			(code "136")
+			(code "135")
 			(name "unconnected-(U9-ROSC_SEL-Pad10)")
 			(class "Default")
 			(node
@@ -21767,7 +21762,7 @@
 			)
 		)
 		(net
-			(code "137")
+			(code "136")
 			(name "unconnected-(U9-TEMP_N-Pad21)")
 			(class "Default")
 			(node
@@ -21778,7 +21773,7 @@
 			)
 		)
 		(net
-			(code "138")
+			(code "137")
 			(name "unconnected-(U9-TEMP_P-Pad20)")
 			(class "Default")
 			(node
@@ -21789,7 +21784,7 @@
 			)
 		)
 		(net
-			(code "139")
+			(code "138")
 			(name "unconnected-(U10-INV_CLKO-Pad12)")
 			(class "Default")
 			(node
@@ -21800,7 +21795,7 @@
 			)
 		)
 		(net
-			(code "140")
+			(code "139")
 			(name "unconnected-(U10-PIN_MODE-Pad19)")
 			(class "Default")
 			(node
@@ -21811,7 +21806,7 @@
 			)
 		)
 		(net
-			(code "141")
+			(code "140")
 			(name "unconnected-(U10-ROSC_SEL-Pad10)")
 			(class "Default")
 			(node
@@ -21822,7 +21817,7 @@
 			)
 		)
 		(net
-			(code "142")
+			(code "141")
 			(name "unconnected-(U10-TEMP_N-Pad21)")
 			(class "Default")
 			(node
@@ -21833,7 +21828,7 @@
 			)
 		)
 		(net
-			(code "143")
+			(code "142")
 			(name "unconnected-(U10-TEMP_P-Pad20)")
 			(class "Default")
 			(node
@@ -21844,7 +21839,7 @@
 			)
 		)
 		(net
-			(code "144")
+			(code "143")
 			(name "unconnected-(U11-INV_CLKO-Pad12)")
 			(class "Default")
 			(node
@@ -21855,7 +21850,7 @@
 			)
 		)
 		(net
-			(code "145")
+			(code "144")
 			(name "unconnected-(U11-PIN_MODE-Pad19)")
 			(class "Default")
 			(node
@@ -21866,7 +21861,7 @@
 			)
 		)
 		(net
-			(code "146")
+			(code "145")
 			(name "unconnected-(U11-ROSC_SEL-Pad10)")
 			(class "Default")
 			(node
@@ -21877,7 +21872,7 @@
 			)
 		)
 		(net
-			(code "147")
+			(code "146")
 			(name "unconnected-(U11-TEMP_N-Pad21)")
 			(class "Default")
 			(node
@@ -21888,7 +21883,7 @@
 			)
 		)
 		(net
-			(code "148")
+			(code "147")
 			(name "unconnected-(U11-TEMP_P-Pad20)")
 			(class "Default")
 			(node
@@ -21899,7 +21894,7 @@
 			)
 		)
 		(net
-			(code "149")
+			(code "148")
 			(name "unconnected-(U12-BO-Pad22)")
 			(class "Default")
 			(node
@@ -21910,7 +21905,7 @@
 			)
 		)
 		(net
-			(code "150")
+			(code "149")
 			(name "unconnected-(U12-CLKO-Pad23)")
 			(class "Default")
 			(node
@@ -21921,7 +21916,7 @@
 			)
 		)
 		(net
-			(code "151")
+			(code "150")
 			(name "unconnected-(U12-CO-Pad25)")
 			(class "Default")
 			(node
@@ -21932,7 +21927,7 @@
 			)
 		)
 		(net
-			(code "152")
+			(code "151")
 			(name "unconnected-(U12-INV_CLKO-Pad12)")
 			(class "Default")
 			(node
@@ -21943,7 +21938,7 @@
 			)
 		)
 		(net
-			(code "153")
+			(code "152")
 			(name "unconnected-(U12-NRSTO-Pad26)")
 			(class "Default")
 			(node
@@ -21954,7 +21949,7 @@
 			)
 		)
 		(net
-			(code "154")
+			(code "153")
 			(name "unconnected-(U12-PIN_MODE-Pad19)")
 			(class "Default")
 			(node
@@ -21965,7 +21960,7 @@
 			)
 		)
 		(net
-			(code "155")
+			(code "154")
 			(name "unconnected-(U12-ROSC_SEL-Pad10)")
 			(class "Default")
 			(node
@@ -21976,7 +21971,7 @@
 			)
 		)
 		(net
-			(code "156")
+			(code "155")
 			(name "unconnected-(U12-TEMP_N-Pad21)")
 			(class "Default")
 			(node
@@ -21987,7 +21982,7 @@
 			)
 		)
 		(net
-			(code "157")
+			(code "156")
 			(name "unconnected-(U12-TEMP_P-Pad20)")
 			(class "Default")
 			(node
@@ -21998,7 +21993,7 @@
 			)
 		)
 		(net
-			(code "158")
+			(code "157")
 			(name "unconnected-(U13-GPIO2-Pad3)")
 			(class "Default")
 			(node
@@ -22009,7 +22004,7 @@
 			)
 		)
 		(net
-			(code "159")
+			(code "158")
 			(name "unconnected-(U13-GPIO3-Pad4)")
 			(class "Default")
 			(node
@@ -22020,7 +22015,7 @@
 			)
 		)
 		(net
-			(code "160")
+			(code "159")
 			(name "unconnected-(U13-GPIO12-Pad7)")
 			(class "Default")
 			(node
@@ -22031,7 +22026,7 @@
 			)
 		)
 		(net
-			(code "161")
+			(code "160")
 			(name "unconnected-(U13-GPIO16-Pad17)")
 			(class "Default")
 			(node
@@ -22042,7 +22037,7 @@
 			)
 		)
 		(net
-			(code "162")
+			(code "161")
 			(name "unconnected-(U13-GPIO21-Pad18)")
 			(class "Default")
 			(node
@@ -22053,7 +22048,7 @@
 			)
 		)
 		(net
-			(code "163")
+			(code "162")
 			(name "unconnected-(U13-NC-Pad9)")
 			(class "Default")
 			(node
@@ -22064,7 +22059,7 @@
 			)
 		)
 		(net
-			(code "164")
+			(code "163")
 			(name "unconnected-(U13-NC-Pad10)")
 			(class "Default")
 			(node
@@ -22075,7 +22070,7 @@
 			)
 		)
 		(net
-			(code "165")
+			(code "164")
 			(name "unconnected-(U13-NC-Pad16)")
 			(class "Default")
 			(node
@@ -22086,7 +22081,7 @@
 			)
 		)
 		(net
-			(code "166")
+			(code "165")
 			(name "unconnected-(U15-CLK-Pad9)")
 			(class "Default")
 			(node
@@ -22097,7 +22092,7 @@
 			)
 		)
 		(net
-			(code "167")
+			(code "166")
 			(name "unconnected-(U15-nALERT-Pad10)")
 			(class "Default")
 			(node
@@ -22108,7 +22103,7 @@
 			)
 		)
 		(net
-			(code "168")
+			(code "167")
 			(name "unconnected-(U16-ALERT-Pad3)")
 			(class "Default")
 			(node
@@ -22119,7 +22114,7 @@
 			)
 		)
 		(net
-			(code "169")
+			(code "168")
 			(name "unconnected-(U17-ALERT-Pad3)")
 			(class "Default")
 			(node
